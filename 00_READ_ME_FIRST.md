@@ -1,5 +1,5 @@
 # Blind terrain skill review
 
-Latest: [ROUND4](round4/00_READ_ME_FIRST.md) — factory-envelope M1 PASS; window curriculum and 800-update M2 still FAIL. Next bounded experiment requested.
+Latest: [ROUND5](round5/00_READ_ME_FIRST.md) — a privileged 452-dim terrain-scan expert solves random box arrays (32/32), but the blind 262-dim student imitation fails (1/48; pure BC 0/32). The review must decide the deployment observation contract and the next experiment.
 
-[Copy prompt](round4/PROMPT_TO_COPY.txt) · [Frozen ROUND2](round2/00_READ_ME_FIRST.md). ROUND3 was local diagnostics; new facts needed for this review are summarized in ROUND4. No new repository, no copied ROUND2 assets.
+[Copy prompt](round5/PROMPT_TO_COPY.txt) · [ROUND4](round4/00_READ_ME_FIRST.md) · [Frozen ROUND2](round2/00_READ_ME_FIRST.md). One repository, one URL; each round adds a directory only.

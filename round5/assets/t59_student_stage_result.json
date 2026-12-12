@@ -1,0 +1,87 @@
+{
+  "stage": "M2",
+  "run": "t59_student400",
+  "PASS": false,
+  "evidence": "M2_t59_student400",
+  "dr_profile": "skill",
+  "no_dr": false,
+  "checkpoint": "outputs/checkpoints/t59_student400/model_399.pt",
+  "latest_checkpoint": "/root/gpufree-data/as2w/work/as2w_blind/outputs/checkpoints/t59_student400/model_399.pt",
+  "updates_this_run": 400,
+  "previous_stage_updates": 0,
+  "stage_updates_total": 400,
+  "failed_gates": {
+    "flat_wz_rmse": {
+      "value": 0.1549251526594162,
+      "less_than": 0.15,
+      "pass": false
+    },
+    "boxes_success": {
+      "value": 0.020833333333333332,
+      "minimum": 0.8,
+      "pass": false
+    },
+    "boxes_cap": {
+      "value": 13.36,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "boxes_stall": {
+      "value": 13.620000000000001,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "slope_up_success": {
+      "value": 0.20833333333333334,
+      "minimum": 0.8,
+      "pass": false
+    }
+  },
+  "per_terrain": {
+    "random_rough": {
+      "success_rate": 0.9375,
+      "planar_RMSE": 0.10213015228509903,
+      "max_cap_seconds": 0.8200000000000001,
+      "max_stall_seconds": 0.12
+    },
+    "boxes": {
+      "success_rate": 0.020833333333333332,
+      "planar_RMSE": 0.23670247197151184,
+      "max_cap_seconds": 13.36,
+      "max_stall_seconds": 13.620000000000001
+    },
+    "slope_up": {
+      "success_rate": 0.20833333333333334,
+      "planar_RMSE": 0.060155440121889114,
+      "max_cap_seconds": 0.0,
+      "max_stall_seconds": 0.0
+    },
+    "slope_down": {
+      "success_rate": 1.0,
+      "planar_RMSE": 0.11423411220312119,
+      "max_cap_seconds": 0.0,
+      "max_stall_seconds": 0.0
+    }
+  },
+  "last_curriculum": {
+    "mean_level": 1.12646484375,
+    "frozen_cells": 0,
+    "closed_windows": 122,
+    "up": 160,
+    "down": 0
+  },
+  "timestamp": "2026-12-13T03:17:20.706021+08:00",
+  "evidence_SHA256SUMS": "9ef32bddc556452e31ee8524481bedfe259acadaab064bc165e7e1f8fccd615e",
+  "evidence_extra_files": [
+    "initial_exploration_audit.json",
+    "train_metrics.jsonl",
+    "expert_qualification.json",
+    "demo_manifest.json",
+    "bc_diagnostic.json",
+    "t59_comparison.json",
+    "t59_comparison.md"
+  ],
+  "closure": "T59 expert qualified but blind student failed; pure BC 0/32 shows the 187-dim height scan is required in closed loop. No extra PPO; M3 not entered; deployment observation contract needs a user decision.",
+  "closed_by": "DSH",
+  "closed_at": "2026-12-13T03:30:00+08:00"
+}

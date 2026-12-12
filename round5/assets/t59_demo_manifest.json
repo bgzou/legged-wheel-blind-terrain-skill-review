@@ -1,0 +1,14 @@
+{
+  "expert": {
+    "wins": [
+      16,
+      16
+    ],
+    "eligible": true,
+    "wheel_action_scale": 0.65,
+    "files": {
+      "outputs/evidence/T59_expert_box/demo_7201/demo.pt": "7dbf1fc31e98aa67cbcf432349bd65c16e8e957dc406b42935a51f981ca04a58",
+      "outputs/evidence/T59_expert_box/demo_7202/demo.pt": "6d27477df46c9d8cec135a1fdb83bda8920c39369d9e3dd088f5893a2545bbc2"
+    }
+  }
+}

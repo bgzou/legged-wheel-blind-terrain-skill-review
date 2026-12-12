@@ -1,0 +1,20 @@
+{
+  "checkpoint": "outputs/checkpoints/t59_bc_only/model.pt",
+  "frames": 160143,
+  "steps": 3000,
+  "batch": 1024,
+  "lr": 0.0001,
+  "final_train_loss": 0.00213,
+  "closed_loop": {
+    "7301": {
+      "success": 0,
+      "episodes": 16,
+      "failed": 11
+    },
+    "7302": {
+      "success": 0,
+      "episodes": 16,
+      "failed": 9
+    }
+  }
+}

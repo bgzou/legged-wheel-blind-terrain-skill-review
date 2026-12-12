@@ -1,0 +1,12 @@
+arm,flat_pass,rough_success,boxes_success,slope_up_success,slope_down_success,boxes_cap_s,boxes_stall_s,up_cap_s,notes
+B,1,46,3,11,48,13.86,11.86,0.08,baseline research comparator
+T45,1,39,1,0,41,13.96,12.06,0.04,command-mix
+T46,0,45,0,0,48,13.56,8.72,0.0,ledge-recovery reward; flat wz .1533; rough cap 2.4
+T47,1,47,0,3,48,15.46,15.22,0.0,B 800 updates
+T48,0,32,11,48,48,15.7,11.6,9.96,single-box demos
+T50,0,38,11,48,48,19.32,13.26,14.36,leg-only demos
+T49B,0,26,3,15,48,10.98,14.28,9.74,verified student init + demos; PPO erased skill
+T51,1,46,3,48,48,12.26,14.06,9.1,single-box demos + flat retention
+T59_student,0,46,1,10,48,13.36,13.62,0.0,privileged expert demos
+T59_pure_bc,n/a,n/a,0/32,n/a,n/a,n/a,n/a,n/a,supervised only; zero wheels crossed
+T59_expert,n/a,n/a,32/32,n/a,n/a,0.88/0.84,0.0/0.1,n/a,privileged 452 actor; not deployable

@@ -1,2 +1,7 @@
-请审阅同一个公开仓库的新ROUND4：https://github.com/bgzou/legged-wheel-blind-terrain-skill-review/tree/main/round4
-按00_READ_ME_FIRST→01_PROMPT_FOR_GPT→02_CONTEXT_BRIEF→03_EVIDENCE_MAP→04_OPEN_QUESTIONS阅读。课程V2已实现、M2总800更新已完成仍FAIL；请一次交全D1–D6完整可执行方案。不能改原门，不能泛泛说加训练。只选下一项≤400更新单变量实验，给参数/补丁/命令/停止/回退；每个结论指证据并区分实测与推断。重点裁决扩大scale后的std=.5、课程覆盖/冻结、受限进度奖励与flat yaw遗忘。不需要原厂raw日志或checkpoint，本包派生数据已足够读现状。
+请审阅同一个公开仓库的新 ROUND5：https://github.com/bgzou/legged-wheel-blind-terrain-skill-review/tree/main/round5
+
+按 00_READ_ME_FIRST → 01_PROMPT_FOR_GPT → 02_CONTEXT_BRIEF → 03_EVIDENCE_MAP → 04_OPEN_QUESTIONS 阅读，再看 assets/ 的表格与原始 gate。
+
+核心事实：地形扫描专家（Actor 452，含 187 维 height_scan）在随机箱阵上 32/32；用其 16 万帧示范蒸馏盲 Actor（262），T51 配方 boxes 1/48，纯 BC（train loss .0021）闭环 0/32。上坡 T51 48/48 但 cap 9.10 s。现在需要你裁决：盲 262 是否还值得继续；若否，部署观测合同怎么改（传感器/维度/重训 M1/M2/M3）；若是，下一项唯一实验是什么；以及上坡 cap 的单变量方案。
+
+请一次交全 D1–D7 完整可执行方案：D1 裁决与置信度；D2 观测合同精确规格或盲走可达性论证；D3 下一项实验（假设/唯一变量/起点/数据/公式/预算/门/停止/预期，含是否 DAgger）；D4 上坡 cap 单变量；D5 训练与验收时间表；D6 风险与反证；D7 一页决策表与推荐。不能改 M2 门；每个数字要具体；区分【实测】【推断】【待核对】并引用 assets 文件；不要泛泛说“加训练/再研究”；若认为前提有错，开头 ≤10 行指出后仍交完整方案。

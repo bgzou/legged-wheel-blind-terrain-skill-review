@@ -1,0 +1,768 @@
+{
+  "B": {
+    "pass": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 1.0,
+        "minimum": 0.9,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.0480828732252121,
+        "less_than": 0.15,
+        "pass": true
+      },
+      "flat_vy_rmse": {
+        "value": 0.0642591342329979,
+        "less_than": 0.12,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.10370012372732162,
+        "less_than": 0.15,
+        "pass": true
+      },
+      "flat_zero_drift": {
+        "value": true,
+        "pass": true
+      },
+      "random_rough_success": {
+        "value": 0.9583333333333334,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "random_rough_velocity": {
+        "value": 0.10820215195417404,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 1.6400000000000001,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "random_rough_stall": {
+        "value": 0.42,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.0625,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.23968252539634705,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "boxes_cap": {
+        "value": 13.86,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 11.86,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.22916666666666666,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.06370943039655685,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 0.08,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "slope_up_stall": {
+        "value": 0.0,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.10756906867027283,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 1.42,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.0,
+        "maximum": 2.0,
+        "pass": true
+      }
+    },
+    "successes": {
+      "random_rough": 46,
+      "boxes": 3,
+      "slope_up": 11,
+      "slope_down": 48
+    },
+    "sha": "7dffcb9bfd6e86f5fed35de0192e23f3860c8e33d0de06165cff095ba0c043b0",
+    "evidence_sha": "ca8eef6b88ec21d2839b12c30a8e5b3a49ffd4495dabbb82df574932170e96ea",
+    "review": [
+      "训练：round4_M2_windowV2_std_inherit_400，2048 env，实做400/预算400 it，状态completed，seed 601；参数量 {'actor': 300960, 'critic': 396289, 'total': 697249}；PPO循环耗时 855.8452049959451 s。"
+    ]
+  },
+  "T48": {
+    "pass": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 1.0,
+        "minimum": 0.9,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.1707027107477188,
+        "less_than": 0.15,
+        "pass": false
+      },
+      "flat_vy_rmse": {
+        "value": 0.07932928949594498,
+        "less_than": 0.12,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.20452991127967834,
+        "less_than": 0.15,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": false,
+        "pass": false
+      },
+      "random_rough_success": {
+        "value": 0.6666666666666666,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "random_rough_velocity": {
+        "value": 0.23245714604854584,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 5.94,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "random_rough_stall": {
+        "value": 0.16,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.22916666666666666,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.2767849564552307,
+        "maximum": 0.25,
+        "pass": false
+      },
+      "boxes_cap": {
+        "value": 15.700000000000001,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 11.6,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 1.0,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "slope_up_velocity": {
+        "value": 0.1778150200843811,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 9.96,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_up_stall": {
+        "value": 0.0,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.2447107583284378,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 2.42,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_down_stall": {
+        "value": 0.0,
+        "maximum": 2.0,
+        "pass": true
+      }
+    },
+    "successes": {
+      "random_rough": 32,
+      "boxes": 11,
+      "slope_up": 48,
+      "slope_down": 48
+    },
+    "sha": "04f16e7d321964674ac7226b99ac2996dc4d2fcaa2e964695b8ef8254fe060fb",
+    "evidence_sha": "28d5e3def3e77516c282537df705588430dbc2765643d7548c7b4e03f1a32b8a",
+    "review": [
+      "训练：t48_demo400，2048 env，实做400/预算400 it，状态completed，seed 601；参数量 {'actor': 300960, 'critic': 396289, 'total': 697249}；PPO循环耗时 948.1823198562488 s。"
+    ]
+  },
+  "T50": {
+    "pass": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 1.0,
+        "minimum": 0.9,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.13020560145378113,
+        "less_than": 0.15,
+        "pass": true
+      },
+      "flat_vy_rmse": {
+        "value": 0.07324995845556259,
+        "less_than": 0.12,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.161044180393219,
+        "less_than": 0.15,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": false,
+        "pass": false
+      },
+      "random_rough_success": {
+        "value": 0.7916666666666666,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "random_rough_velocity": {
+        "value": 0.22546996176242828,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 8.82,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "random_rough_stall": {
+        "value": 0.22,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.22916666666666666,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.27298885583877563,
+        "maximum": 0.25,
+        "pass": false
+      },
+      "boxes_cap": {
+        "value": 19.32,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 13.26,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 1.0,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "slope_up_velocity": {
+        "value": 0.15240713953971863,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 14.36,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_up_stall": {
+        "value": 0.04,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.24271921813488007,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 11.18,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_down_stall": {
+        "value": 0.04,
+        "maximum": 2.0,
+        "pass": true
+      }
+    },
+    "successes": {
+      "random_rough": 38,
+      "boxes": 11,
+      "slope_up": 48,
+      "slope_down": 48
+    },
+    "sha": "0fdeafc1c70051c418ea29c9678a87958332046bd2a94050e34bccb8af68d481",
+    "evidence_sha": "0085bb23bad1c261cd585a5639f2517dca0e28dd6f68d34edeec5aee6a43a93b",
+    "review": [
+      "训练：t50_leg_demo400，2048 env，实做400/预算400 it，状态completed，seed 601；参数量 {'actor': 300960, 'critic': 396289, 'total': 697249}；PPO循环耗时 863.465033874847 s。"
+    ]
+  },
+  "T49B": {
+    "pass": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 1.0,
+        "minimum": 0.9,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.11698660999536514,
+        "less_than": 0.15,
+        "pass": true
+      },
+      "flat_vy_rmse": {
+        "value": 0.057453226298093796,
+        "less_than": 0.12,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.23447474837303162,
+        "less_than": 0.15,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": true,
+        "pass": true
+      },
+      "random_rough_success": {
+        "value": 0.5416666666666666,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "random_rough_velocity": {
+        "value": 0.2727137506008148,
+        "maximum": 0.25,
+        "pass": false
+      },
+      "random_rough_cap": {
+        "value": 6.0,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "random_rough_stall": {
+        "value": 5.38,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "boxes_success": {
+        "value": 0.0625,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.2566585838794708,
+        "maximum": 0.25,
+        "pass": false
+      },
+      "boxes_cap": {
+        "value": 10.98,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 14.280000000000001,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.3125,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.19058313965797424,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 9.74,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_up_stall": {
+        "value": 10.5,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.2040838897228241,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 0.14,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.28,
+        "maximum": 2.0,
+        "pass": true
+      }
+    },
+    "successes": {
+      "random_rough": 26,
+      "boxes": 3,
+      "slope_up": 15,
+      "slope_down": 48
+    },
+    "sha": "e268ee1ccbadc8b9395c8ff969c802545ad9384018e37c3a6b9c69239fb89583",
+    "evidence_sha": "f49e4d16be75651b5bc76815d6dcd0d9e48a676a68f00543cba483e03cdcef67",
+    "review": [
+      "训练：t49b_verified400，2048 env，实做400/预算400 it，状态completed，seed 601；参数量 {'actor': 300960, 'critic': 396289, 'total': 697249}；PPO循环耗时 919.8067159457132 s。"
+    ]
+  },
+  "T51": {
+    "pass": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 1.0,
+        "minimum": 0.9,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.041375573724508286,
+        "less_than": 0.15,
+        "pass": true
+      },
+      "flat_vy_rmse": {
+        "value": 0.05640183016657829,
+        "less_than": 0.12,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.13392424583435059,
+        "less_than": 0.15,
+        "pass": true
+      },
+      "flat_zero_drift": {
+        "value": true,
+        "pass": true
+      },
+      "random_rough_success": {
+        "value": 0.9583333333333334,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "random_rough_velocity": {
+        "value": 0.11824063956737518,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 0.88,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "random_rough_stall": {
+        "value": 0.2,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.0625,
+        "minimum": 0.8,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.24805788695812225,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "boxes_cap": {
+        "value": 12.26,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 14.06,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 1.0,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "slope_up_velocity": {
+        "value": 0.11211884766817093,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 9.1,
+        "maximum": 2.0,
+        "pass": false
+      },
+      "slope_up_stall": {
+        "value": 0.0,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "minimum": 0.8,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.1024327427148819,
+        "maximum": 0.25,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 0.0,
+        "maximum": 2.0,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.0,
+        "maximum": 2.0,
+        "pass": true
+      }
+    },
+    "successes": {
+      "random_rough": 46,
+      "boxes": 3,
+      "slope_up": 48,
+      "slope_down": 48
+    },
+    "sha": "1312691c7b642bd646ae3c2f33ca40cff850f4d2ee9063231cdff63fffcf5e14",
+    "evidence_sha": "29ee5f5870c015a54bdbbf0214f9f58093ba976b8051f70c266328ac28d98abf",
+    "review": [
+      "训练：t51_retention400，2048 env，实做400/预算400 it，状态completed，seed 601；参数量 {'actor': 300960, 'critic': 396289, 'total': 697249}；PPO循环耗时 924.374917387031 s。"
+    ]
+  },
+  "qualification": {
+    "t53": {
+      "validate6122": {
+        "index": 0,
+        "wins": 3,
+        "episodes": 16,
+        "stall": 14.82,
+        "cap": 0.0,
+        "planar": 0.27943022300177406,
+        "rear_x": 1.9448740482330322
+      },
+      "blind": {
+        "index": 0,
+        "wins": 5,
+        "episodes": 16,
+        "stall": 3.1,
+        "cap": 16.580000000000002,
+        "planar": 0.26565746736491325,
+        "rear_x": 1.750159740447998
+      },
+      "search": {
+        "index": 0,
+        "wins": 6,
+        "episodes": 8,
+        "stall": 1.5,
+        "cap": 0.0,
+        "planar": 0.23534710020457864,
+        "rear_x": 3.213968276977539
+      },
+      "original_teacher": {
+        "index": 0,
+        "wins": 6,
+        "episodes": 8,
+        "stall": 1.5,
+        "cap": 0.0,
+        "planar": 0.23534710020457864,
+        "rear_x": 3.213968276977539
+      },
+      "validate6121": {
+        "index": 0,
+        "wins": 10,
+        "episodes": 16,
+        "stall": 0.52,
+        "cap": 0.0,
+        "planar": 0.23235566216244607,
+        "rear_x": 3.174307703971863
+      },
+      "eligible": false,
+      "planar_definition": "root mean sum squared horizontal velocity error over valid frames"
+    },
+    "t54": {
+      "search": {
+        "index": 28,
+        "wins": 7,
+        "episodes": 8,
+        "stall": 0.32,
+        "cap": 0.0,
+        "planar": 0.20874296318779537,
+        "rear_x": 3.27974534034729,
+        "pulses": 118
+      },
+      "validate6132": {
+        "index": 0,
+        "wins": 13,
+        "episodes": 16,
+        "stall": 1.08,
+        "cap": 0.0,
+        "planar": 0.20380986397192657,
+        "rear_x": 3.209821343421936,
+        "pulses": 263
+      },
+      "validate6133": {
+        "index": 0,
+        "wins": 7,
+        "episodes": 16,
+        "stall": 0.72,
+        "cap": 0.0,
+        "planar": 0.2700666735580799,
+        "rear_x": 3.297690749168396,
+        "pulses": 264
+      },
+      "eligible": false
+    },
+    "t55": {
+      "search": {
+        "index": 50,
+        "wins": 6,
+        "episodes": 8,
+        "stall": 0.32,
+        "cap": 0.0,
+        "planar": 0.21387321971409012,
+        "rear_x": 3.313793897628784,
+        "pulses": 156,
+        "previews": 127
+      },
+      "validate6141": {
+        "index": 0,
+        "wins": 4,
+        "episodes": 16,
+        "stall": 1.24,
+        "cap": 0.0,
+        "planar": 0.2798411698488871,
+        "rear_x": 1.5691444277763367,
+        "pulses": 457,
+        "previews": 348
+      },
+      "validate6142": {
+        "index": 0,
+        "wins": 14,
+        "episodes": 16,
+        "stall": 0.32,
+        "cap": 0.0,
+        "planar": 0.21047792408878396,
+        "rear_x": 3.334681749343872,
+        "pulses": 235,
+        "previews": 193
+      },
+      "eligible": false
+    }
+  },
+  "closed_loop": {
+    "post_t49b_0435": 2,
+    "post_t50_0435": 9,
+    "post_t49b_055": 0,
+    "post_t50_055": 0,
+    "post_initializer_055": 13,
+    "post_initializer_0435": 16
+  },
+  "paired": {
+    "blind_left_6114": {
+      "num_envs": 16,
+      "first_loaded": 16,
+      "second_loaded": 14,
+      "wins": 14
+    },
+    "blind_left_6115": {
+      "num_envs": 16,
+      "first_loaded": 16,
+      "second_loaded": 15,
+      "wins": 15
+    },
+    "blind_right_6114": {
+      "num_envs": 16,
+      "first_loaded": 14,
+      "second_loaded": 14,
+      "wins": 14
+    },
+    "blind_right_6115": {
+      "num_envs": 16,
+      "first_loaded": 16,
+      "second_loaded": 16,
+      "wins": 16
+    },
+    "teacher_left_6114": {
+      "num_envs": 16,
+      "first_loaded": 13,
+      "second_loaded": 12,
+      "wins": 12
+    },
+    "teacher_right_6114": {
+      "num_envs": 16,
+      "first_loaded": 13,
+      "second_loaded": 11,
+      "wins": 11
+    }
+  }
+}
