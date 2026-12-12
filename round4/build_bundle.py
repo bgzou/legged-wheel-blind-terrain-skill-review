@@ -4,7 +4,7 @@ r=Path(__file__).resolve().parent
 for p in r.rglob('*.md'):
  for link in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):
   if not link.startswith(('http:','https:','#')):assert (p.parent/link.split('#')[0]).exists(),(p,link)
-files=[p for p in sorted(r.rglob('*')) if p.is_file() and p.name not in ['MANIFEST.csv','SHA256SUMS.txt'] and '__pycache__' not in p.parts]
+files=[p for p in sorted(r.rglob('*')) if p.is_file() and p not in [r/'MANIFEST.csv',r/'SHA256SUMS.txt'] and '__pycache__' not in p.parts]
 for p in files:
  assert p.relative_to(r).as_posix().isascii(),p
  assert p.suffix.lower() not in ['.pt','.npz','.log','.pyc'],p
