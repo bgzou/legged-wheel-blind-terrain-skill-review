@@ -1,0 +1,97 @@
+{
+  "test_kind": "URDF FK workspace and existing 48 box episodes; no new simulation/PPO",
+  "checkpoint_sha256": "e98ba77cb76cc0d782d74757923ee499104957356af6f550b3fbdb5bc0537a0b",
+  "kinematic_workspace": {
+    "FL": {
+      "nominal_wheel_center_z_body_m": -0.3417092275376979,
+      "max_geometric_retraction_m": 0.066213015575458,
+      "max_extension_m": 0.035350002898178245
+    },
+    "FR": {
+      "nominal_wheel_center_z_body_m": -0.3413007677228917,
+      "max_geometric_retraction_m": 0.06639032674724166,
+      "max_extension_m": 0.03555490934425881
+    },
+    "RL": {
+      "nominal_wheel_center_z_body_m": -0.34109448960173905,
+      "max_geometric_retraction_m": 0.05855411274493827,
+      "max_extension_m": 0.035621047959833396
+    },
+    "RR": {
+      "nominal_wheel_center_z_body_m": -0.3428042817101339,
+      "max_geometric_retraction_m": 0.05780283052785917,
+      "max_extension_m": 0.034747694579145116
+    }
+  },
+  "observed_upright_box_approach": {
+    "FL": {
+      "max_retraction_per_episode_median_m": 0.032056598418054666,
+      "max_retraction_per_episode_p95_m": 0.06377080351940437,
+      "approach_retraction_p95_m": 0.03282860423793282,
+      "airborne_and_world_rise_over_2cm_fraction": 0.007337492323108252,
+      "target_offset_abs_p95_rad": [
+        0.11914754700660704,
+        0.2500000071525573,
+        0.13122283458709705
+      ],
+      "joint_target_tracking_RMS_rad": [
+        0.06110081821680069,
+        0.08998648822307587,
+        0.1173510029911995
+      ]
+    },
+    "FR": {
+      "max_retraction_per_episode_median_m": 0.019306770668337248,
+      "max_retraction_per_episode_p95_m": 0.06326838781931038,
+      "approach_retraction_p95_m": 0.025531186233399058,
+      "airborne_and_world_rise_over_2cm_fraction": 3.232375472734913e-05,
+      "target_offset_abs_p95_rad": [
+        0.12499997806549074,
+        0.190122194290161,
+        0.16527027130126945
+      ],
+      "joint_target_tracking_RMS_rad": [
+        0.07592214643955231,
+        0.1308870017528534,
+        0.16848908364772797
+      ]
+    },
+    "RL": {
+      "max_retraction_per_episode_median_m": 0.026785671768318614,
+      "max_retraction_per_episode_p95_m": 0.0503432226376414,
+      "approach_retraction_p95_m": 0.04334184139449109,
+      "airborne_and_world_rise_over_2cm_fraction": 0.0018747777741862494,
+      "target_offset_abs_p95_rad": [
+        0.11284042382240295,
+        0.10332626342773435,
+        0.19999999046325678
+      ],
+      "joint_target_tracking_RMS_rad": [
+        0.06481215357780457,
+        0.153352290391922,
+        0.24861615896224976
+      ]
+    },
+    "RR": {
+      "max_retraction_per_episode_median_m": 0.02833801366953398,
+      "max_retraction_per_episode_p95_m": 0.05206610495515256,
+      "approach_retraction_p95_m": 0.032492633957667126,
+      "airborne_and_world_rise_over_2cm_fraction": 0.0,
+      "target_offset_abs_p95_rad": [
+        0.09306598854064939,
+        0.11697591304779051,
+        0.19999999046325678
+      ],
+      "joint_target_tracking_RMS_rad": [
+        0.05843932181596756,
+        0.13517190515995026,
+        0.17988337576389313
+      ]
+    }
+  },
+  "notes": [
+    "Workspace is independent single-leg kinematics with fixed trunk, not a proof of dynamic feasibility.",
+    "Retraction is wheel-center rise relative to trunk; all-leg retraction may lower the trunk.",
+    "World rise+no contact is a proxy; local per-wheel ground clearance was not recorded."
+  ]
+}

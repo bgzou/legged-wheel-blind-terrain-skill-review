@@ -1,0 +1,116 @@
+{
+  "class_type": "isaaclab.terrains.terrain_importer:TerrainImporter",
+  "collision_group": -1,
+  "prim_path": "/World/ground",
+  "num_envs": 1,
+  "terrain_type": "generator",
+  "terrain_generator": {
+    "class_type": "as2w_rl.tasks.manager_based.locomotion.as2w.mdp.curriculum:AS2WTerrainGenerator",
+    "seed": null,
+    "curriculum": true,
+    "size": [
+      8.0,
+      8.0
+    ],
+    "border_width": 0.0,
+    "border_height": 1.0,
+    "num_rows": 10,
+    "num_cols": 20,
+    "color_scheme": "none",
+    "horizontal_scale": 0.1,
+    "vertical_scale": 0.005,
+    "slope_threshold": 0.75,
+    "sub_terrains": {
+      "flat": {
+        "function": "isaaclab.terrains.trimesh.mesh_terrains:flat_terrain",
+        "proportion": 0.25,
+        "size": [
+          10.0,
+          10.0
+        ],
+        "convert_to_heightfield": false,
+        "flat_patch_sampling": null
+      },
+      "random_rough": {
+        "function": "as2w_rl.tasks.manager_based.locomotion.as2w.mdp.curriculum:graded_rough",
+        "proportion": 0.25,
+        "size": [
+          10.0,
+          10.0
+        ],
+        "convert_to_heightfield": true,
+        "flat_patch_sampling": null,
+        "border_width": 0.25,
+        "horizontal_scale": 0.1,
+        "vertical_scale": 0.005,
+        "slope_threshold": null,
+        "noise_range": [
+          -0.05,
+          0.05
+        ],
+        "noise_step": 0.005,
+        "downsampled_scale": 0.2
+      },
+      "boxes": {
+        "function": "as2w_rl.tasks.manager_based.locomotion.as2w.mdp.curriculum:positive_boxes",
+        "proportion": 0.2,
+        "size": [
+          10.0,
+          10.0
+        ],
+        "convert_to_heightfield": false,
+        "flat_patch_sampling": null
+      },
+      "slope_up": {
+        "function": "as2w_rl.tasks.manager_based.locomotion.as2w.mdp.curriculum:straight_slope",
+        "proportion": 0.15,
+        "size": [
+          10.0,
+          10.0
+        ],
+        "convert_to_heightfield": false,
+        "flat_patch_sampling": null,
+        "down": false
+      },
+      "slope_down": {
+        "function": "as2w_rl.tasks.manager_based.locomotion.as2w.mdp.curriculum:straight_slope",
+        "proportion": 0.15,
+        "size": [
+          10.0,
+          10.0
+        ],
+        "convert_to_heightfield": false,
+        "flat_patch_sampling": null,
+        "down": true
+      }
+    },
+    "difficulty_range": [
+      0.0,
+      1.0
+    ],
+    "use_cache": false,
+    "cache_dir": "/tmp/isaaclab/terrains"
+  },
+  "usd_path": null,
+  "env_spacing": null,
+  "use_terrain_origins": true,
+  "visual_material": null,
+  "physics_material": {
+    "func": "isaaclab.sim.spawners.materials.physics_materials:spawn_rigid_body_material",
+    "static_friction": 0.6,
+    "dynamic_friction": 0.4,
+    "restitution": 0.0,
+    "density": null,
+    "compliant_contact_stiffness": null,
+    "compliant_contact_damping": null,
+    "compliant_contact_acceleration_spring": null,
+    "friction_combine_mode": null,
+    "restitution_combine_mode": null,
+    "damping_combine_mode": null,
+    "_usd_applied_schema": "PhysxMaterialAPI",
+    "_usd_field_exceptions": {},
+    "_usd_namespace": "physxMaterial"
+  },
+  "max_init_terrain_level": 1,
+  "debug_vis": false
+}

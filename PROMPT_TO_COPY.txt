@@ -1,0 +1,10 @@
+ROUND 2 PROMPT — paste the file below into the web LLM (unchanged from the original round-2 ask):
+
+    round2/PROMPT_TO_COPY.txt
+
+Repository: https://github.com/bgzou/legged-wheel-blind-terrain-skill-review
+Read order: round2/00_READ_ME_FIRST.md  ->  round2/01_PROMPT_FOR_GPT.md  ->  round2/02_CONTEXT_BRIEF.md
+            ->  round2/03_EVIDENCE_MAP.md  ->  round2/04_OPEN_QUESTIONS.md  ->  round2/assets/
+
+This file only exists so old links keep working. New rounds put their own prompt at
+`roundN/PROMPT_TO_COPY.txt` and this pointer is updated to the latest round.
