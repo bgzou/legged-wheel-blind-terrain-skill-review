@@ -1,0 +1,170 @@
+{
+  "uses_existing_trajectories_only": true,
+  "additional_simulation_steps": 0,
+  "additional_optimizer_updates": 0,
+  "checkpoint_sha256": "ad50dc37d124bdb7b0f247553145c2d4e84ca8c2b98b2b58361e6c61e9726f79",
+  "PASS": false,
+  "per_terrain": {
+    "flat": {
+      "episodes": 48,
+      "completed_task": 48,
+      "physical_failures": 0,
+      "timeout_without_completion": 0,
+      "terminations_at_valid_steps": {
+        "time_out": 48,
+        "trunk_contact": 0,
+        "hip_contact": 0,
+        "bad_orientation": 0,
+        "low_clearance": 0,
+        "invalid_surface": 0,
+        "nonfinite": 0
+      },
+      "body_vx_mean": 0.003583568846806884,
+      "height_p05": 0.2540954053401947,
+      "target_cap_fraction": 0.10448958333333333,
+      "actual_speed_near_cap_fraction": 0.0115,
+      "actual_wheel_speed_abs_mean_when_target_capped": 5.322256088256836,
+      "wheel_torque_abs_mean_when_target_capped": 2.118023157119751,
+      "maximum_contiguous_target_cap_s": 19.5,
+      "maximum_contiguous_stall_s": 0.7000000000000001
+    },
+    "random_rough": {
+      "episodes": 48,
+      "completed_task": 48,
+      "physical_failures": 0,
+      "timeout_without_completion": 0,
+      "terminations_at_valid_steps": {
+        "time_out": 0,
+        "trunk_contact": 0,
+        "hip_contact": 0,
+        "bad_orientation": 0,
+        "low_clearance": 0,
+        "invalid_surface": 0,
+        "nonfinite": 0
+      },
+      "body_vx_mean": 0.2888457477092743,
+      "height_p05": 0.3921138048171997,
+      "target_cap_fraction": 0.1889733225545675,
+      "actual_speed_near_cap_fraction": 0.006273241713823767,
+      "actual_wheel_speed_abs_mean_when_target_capped": 5.206141471862793,
+      "wheel_torque_abs_mean_when_target_capped": 2.0957024097442627,
+      "maximum_contiguous_target_cap_s": 9.98,
+      "maximum_contiguous_stall_s": 0.34
+    },
+    "boxes": {
+      "episodes": 48,
+      "completed_task": 0,
+      "physical_failures": 4,
+      "timeout_without_completion": 44,
+      "terminations_at_valid_steps": {
+        "time_out": 44,
+        "trunk_contact": 0,
+        "hip_contact": 4,
+        "bad_orientation": 0,
+        "low_clearance": 0,
+        "invalid_surface": 0,
+        "nonfinite": 0
+      },
+      "body_vx_mean": 0.0744759738445282,
+      "height_p05": 0.4118688404560089,
+      "target_cap_fraction": 0.21868708734711548,
+      "actual_speed_near_cap_fraction": 0.011586751812966771,
+      "actual_wheel_speed_abs_mean_when_target_capped": 4.47037410736084,
+      "wheel_torque_abs_mean_when_target_capped": 3.1271119117736816,
+      "maximum_contiguous_target_cap_s": 17.28,
+      "maximum_contiguous_stall_s": 14.02
+    },
+    "slope_up": {
+      "episodes": 48,
+      "completed_task": 0,
+      "physical_failures": 0,
+      "timeout_without_completion": 48,
+      "terminations_at_valid_steps": {
+        "time_out": 48,
+        "trunk_contact": 0,
+        "hip_contact": 0,
+        "bad_orientation": 0,
+        "low_clearance": 0,
+        "invalid_surface": 0,
+        "nonfinite": 0
+      },
+      "body_vx_mean": 0.23512141406536102,
+      "height_p05": 0.3873390257358551,
+      "target_cap_fraction": 0.20769270833333334,
+      "actual_speed_near_cap_fraction": 0.0026979166666666666,
+      "actual_wheel_speed_abs_mean_when_target_capped": 4.938138484954834,
+      "wheel_torque_abs_mean_when_target_capped": 2.3968749046325684,
+      "maximum_contiguous_target_cap_s": 14.98,
+      "maximum_contiguous_stall_s": 0.06
+    },
+    "slope_down": {
+      "episodes": 48,
+      "completed_task": 48,
+      "physical_failures": 0,
+      "timeout_without_completion": 0,
+      "terminations_at_valid_steps": {
+        "time_out": 0,
+        "trunk_contact": 0,
+        "hip_contact": 0,
+        "bad_orientation": 0,
+        "low_clearance": 0,
+        "invalid_surface": 0,
+        "nonfinite": 0
+      },
+      "body_vx_mean": 0.3825138807296753,
+      "height_p05": 0.39915385842323303,
+      "target_cap_fraction": 0.19276699029126212,
+      "actual_speed_near_cap_fraction": 0.004570041608876561,
+      "actual_wheel_speed_abs_mean_when_target_capped": 5.351522922515869,
+      "wheel_torque_abs_mean_when_target_capped": 1.8306663036346436,
+      "maximum_contiguous_target_cap_s": 12.08,
+      "maximum_contiguous_stall_s": 0.06
+    }
+  },
+  "failed_gates": {
+    "flat_zero_drift": {
+      "value": false,
+      "pass": false
+    },
+    "random_rough_cap": {
+      "value": 9.98,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "boxes_success": {
+      "value": 0.0,
+      "minimum": 0.8,
+      "pass": false
+    },
+    "boxes_velocity": {
+      "value": 0.2579467296600342,
+      "maximum": 0.25,
+      "pass": false
+    },
+    "boxes_cap": {
+      "value": 17.28,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "boxes_stall": {
+      "value": 14.02,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "slope_up_success": {
+      "value": 0.0,
+      "minimum": 0.8,
+      "pass": false
+    },
+    "slope_up_cap": {
+      "value": 14.98,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "slope_down_cap": {
+      "value": 12.08,
+      "maximum": 2.0,
+      "pass": false
+    }
+  }
+}

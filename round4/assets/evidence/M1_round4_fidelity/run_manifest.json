@@ -1,0 +1,61 @@
+{
+  "stage": "M1",
+  "git_commit": "b22858e30d67c2f4ecef83b713adfc11634e0cd5",
+  "config_sha256": "fe8bc4fe16f21bc7dc17976ec21b30a9c1fcc7b74c7ceb783a72e7770a942c99",
+  "envs": 2048,
+  "iters": 400,
+  "seed": 601,
+  "taskbook_version": "V2/2026-12-12 + R-001",
+  "revision": "reward base height .403; observation reference unchanged",
+  "started_at": "2026-12-12T14:15:27.764607+08:00",
+  "state": "completed",
+  "checkpoint_manifests": [
+    "checkpoint_best.pt.manifest.json",
+    "checkpoint_latest.pt.manifest.json",
+    "checkpoint_stage_end.pt.manifest.json",
+    "model_400.pt.manifest.json",
+    "model_450.pt.manifest.json",
+    "model_500.pt.manifest.json",
+    "model_550.pt.manifest.json",
+    "model_600.pt.manifest.json",
+    "model_650.pt.manifest.json",
+    "model_700.pt.manifest.json",
+    "model_750.pt.manifest.json",
+    "model_799.pt.manifest.json"
+  ],
+  "asset_sha256": "05da624085b16c91a9223b77872d568d97c44e480d29f3ce6933a9554bfb7d2c",
+  "resume": "outputs/checkpoints/round3_F2_envelope/model_399.pt",
+  "training_performed": true,
+  "parameters": {
+    "actor": 300960,
+    "critic": 396289,
+    "total": 697249
+  },
+  "resume_sha256": "1f1f9b297d84c1329276d89d845164b38344b6cc868fd5ab35b9858bca691dc0",
+  "latest_checkpoint": "/root/gpufree-data/as2w/work/as2w_blind/outputs/checkpoints/round3_F2_envelope_800/model_799.pt",
+  "iterations_completed_this_run": 400,
+  "peak_gpu_mib": 3775.0,
+  "min_disk_gib": 40.582908630371094,
+  "elapsed_seconds": 489.0903645846993,
+  "finished_at": "2026-12-12T14:23:59.836594+08:00",
+  "best_checkpoint": "/root/gpufree-data/as2w/work/as2w_blind/outputs/checkpoints/round3_F2_envelope_800/checkpoint_best.pt",
+  "selected_evaluation": "round4_M1_fidelity_eval",
+  "stage_gate_PASS": true,
+  "evaluation_manifest": {
+    "git_commit": "93e5ee3a77f2e415be74af6ecbf461b4311ec6f4",
+    "config_sha256": "e1a3193c8fbceaa15df8a4a72452e58ea775c9d22da680851c8ca90752c306b0",
+    "envs": 16,
+    "iters": 0,
+    "seed": [
+      1701,
+      2701,
+      3701
+    ],
+    "taskbook_version": "V2+R-001",
+    "checkpoint": "outputs/checkpoints/round3_F2_envelope_800/model_799.pt",
+    "checkpoint_sha256": "4347178ea9045bbb8f302d2ba83e140175629312328cdf29f55f7d4f15d67576",
+    "stage": "M1"
+  },
+  "selected_checkpoint": "outputs/checkpoints/round3_F2_envelope_800/model_799.pt",
+  "selected_checkpoint_sha256": "4347178ea9045bbb8f302d2ba83e140175629312328cdf29f55f7d4f15d67576"
+}

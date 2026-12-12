@@ -1,0 +1,535 @@
+{
+  "stage": "M1",
+  "checkpoint": "outputs/checkpoints/round3_F2_envelope_800/model_799.pt",
+  "checkpoint_sha256": "4347178ea9045bbb8f302d2ba83e140175629312328cdf29f55f7d4f15d67576",
+  "seeds": [
+    1701,
+    2701,
+    3701
+  ],
+  "episodes_per_terrain": 48,
+  "full_episode_duration_s": 20,
+  "success_rate": 1.0,
+  "no_failure_rate": 1.0,
+  "vx_vy_wz_rmse": [
+    0.03724933788180351,
+    0.05568856745958328,
+    0.1250690370798111
+  ],
+  "gate": {
+    "no_failure_rate": {
+      "value": 1.0,
+      "minimum": 0.9,
+      "pass": true
+    },
+    "vx_rmse": {
+      "value": 0.03724933788180351,
+      "less_than": 0.15,
+      "pass": true
+    },
+    "vy_rmse": {
+      "value": 0.05568856745958328,
+      "less_than": 0.12,
+      "pass": true
+    },
+    "wz_rmse": {
+      "value": 0.1250690370798111,
+      "less_than": 0.15,
+      "pass": true
+    },
+    "zero_drift": {
+      "value": true,
+      "pass": true
+    }
+  },
+  "PASS": true,
+  "per_seed": [
+    {
+      "seed": 1701,
+      "terrain": "flat",
+      "height": null,
+      "episodes": 16,
+      "no_failure_episode_rate": 1.0,
+      "task_success_rate": 1.0,
+      "goal_reached": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "max_cap_seconds": 19.86,
+      "max_stall_seconds": 0.1,
+      "rmse_vx_vy_wz": [
+        0.037340402603149414,
+        0.06177350506186485,
+        0.11192543059587479
+      ],
+      "zero_command": [
+        {
+          "env": 0,
+          "mean_speed_last_10s": 0.0005731484852731228,
+          "displacement_last_10s": 0.000474115542601794,
+          "yaw_change_last_10s": 0.004372570011682592,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 1,
+          "mean_speed_last_10s": 0.0005667821387760341,
+          "displacement_last_10s": 0.00033270963467657566,
+          "yaw_change_last_10s": 0.0037614789943204163,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 2,
+          "mean_speed_last_10s": 0.0006885554757900536,
+          "displacement_last_10s": 0.0012038999702781439,
+          "yaw_change_last_10s": 0.006613187431714171,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 3,
+          "mean_speed_last_10s": 0.0006109363748691976,
+          "displacement_last_10s": 0.000952602771576494,
+          "yaw_change_last_10s": 0.004123597483573105,
+          "failed": false,
+          "pass": true
+        }
+      ],
+      "zero_drift_pass": true,
+      "failed_episodes": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "episode_steps": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "elapsed_seconds": 76.36970212776214,
+      "checkpoint": "/root/gpufree-data/as2w/work/as2w_blind/outputs/checkpoints/round3_F2_envelope_800/model_799.pt",
+      "checkpoint_sha256": "4347178ea9045bbb8f302d2ba83e140175629312328cdf29f55f7d4f15d67576",
+      "standard_DR": false,
+      "base_height_mean": 0.41449466347694397,
+      "wheel_target_saturation": 0.0978125,
+      "torque_rms": [
+        4.5355072021484375,
+        3.987169027328491,
+        6.990731716156006,
+        5.595167636871338,
+        4.145434379577637,
+        5.558315753936768,
+        7.363597393035889,
+        3.2932851314544678,
+        6.4694647789001465,
+        3.846653461456299,
+        4.899108409881592,
+        9.89350414276123,
+        3.2559077739715576,
+        1.257932186126709,
+        1.8299065828323364,
+        1.2560442686080933
+      ]
+    },
+    {
+      "seed": 2701,
+      "terrain": "flat",
+      "height": null,
+      "episodes": 16,
+      "no_failure_episode_rate": 1.0,
+      "task_success_rate": 1.0,
+      "goal_reached": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "max_cap_seconds": 19.66,
+      "max_stall_seconds": 0.0,
+      "rmse_vx_vy_wz": [
+        0.03241546079516411,
+        0.053335364907979965,
+        0.13996252417564392
+      ],
+      "zero_command": [
+        {
+          "env": 0,
+          "mean_speed_last_10s": 0.0009261110099032521,
+          "displacement_last_10s": 0.00027282274095341563,
+          "yaw_change_last_10s": 0.005301556164098178,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 1,
+          "mean_speed_last_10s": 0.0009525284403935075,
+          "displacement_last_10s": 0.0005243021878413856,
+          "yaw_change_last_10s": 0.005427151449160707,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 2,
+          "mean_speed_last_10s": 0.0008904447313398123,
+          "displacement_last_10s": 0.0011570467613637447,
+          "yaw_change_last_10s": 0.00451318589878226,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 3,
+          "mean_speed_last_10s": 0.0006201307405717671,
+          "displacement_last_10s": 0.0009000028949230909,
+          "yaw_change_last_10s": 0.0045293438532567065,
+          "failed": false,
+          "pass": true
+        }
+      ],
+      "zero_drift_pass": true,
+      "failed_episodes": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "episode_steps": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "elapsed_seconds": 78.41407145978883,
+      "checkpoint": "/root/gpufree-data/as2w/work/as2w_blind/outputs/checkpoints/round3_F2_envelope_800/model_799.pt",
+      "checkpoint_sha256": "4347178ea9045bbb8f302d2ba83e140175629312328cdf29f55f7d4f15d67576",
+      "standard_DR": false,
+      "base_height_mean": 0.4127998650074005,
+      "wheel_target_saturation": 0.09765625,
+      "torque_rms": [
+        3.7794148921966553,
+        4.962635040283203,
+        6.269488334655762,
+        7.265859127044678,
+        4.732900619506836,
+        5.659327983856201,
+        9.134077072143555,
+        3.224552631378174,
+        6.113117218017578,
+        2.892540693283081,
+        6.4234538078308105,
+        11.345748901367188,
+        3.218972682952881,
+        1.513305902481079,
+        1.5913385152816772,
+        1.4773236513137817
+      ]
+    },
+    {
+      "seed": 3701,
+      "terrain": "flat",
+      "height": null,
+      "episodes": 16,
+      "no_failure_episode_rate": 1.0,
+      "task_success_rate": 1.0,
+      "goal_reached": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "max_cap_seconds": 19.76,
+      "max_stall_seconds": 0.16,
+      "rmse_vx_vy_wz": [
+        0.04144342616200447,
+        0.051412153989076614,
+        0.12170560657978058
+      ],
+      "zero_command": [
+        {
+          "env": 0,
+          "mean_speed_last_10s": 0.0003631065192166716,
+          "displacement_last_10s": 0.00016581219097133726,
+          "yaw_change_last_10s": 9.416674687179327e-06,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 1,
+          "mean_speed_last_10s": 0.00037596316542476416,
+          "displacement_last_10s": 0.0002580808359198272,
+          "yaw_change_last_10s": 0.0003255632497507488,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 2,
+          "mean_speed_last_10s": 0.00043963277130387723,
+          "displacement_last_10s": 0.0005600752192549407,
+          "yaw_change_last_10s": 0.0008844872094158351,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 3,
+          "mean_speed_last_10s": 0.00032732629915699363,
+          "displacement_last_10s": 6.561061309184879e-05,
+          "yaw_change_last_10s": 2.123324566082052e-06,
+          "failed": false,
+          "pass": true
+        }
+      ],
+      "zero_drift_pass": true,
+      "failed_episodes": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "episode_steps": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "elapsed_seconds": 75.95471485424787,
+      "checkpoint": "/root/gpufree-data/as2w/work/as2w_blind/outputs/checkpoints/round3_F2_envelope_800/model_799.pt",
+      "checkpoint_sha256": "4347178ea9045bbb8f302d2ba83e140175629312328cdf29f55f7d4f15d67576",
+      "standard_DR": false,
+      "base_height_mean": 0.4213384985923767,
+      "wheel_target_saturation": 0.07625,
+      "torque_rms": [
+        4.104163646697998,
+        6.301778316497803,
+        5.255858898162842,
+        6.206661224365234,
+        5.54265022277832,
+        5.980209827423096,
+        7.484747886657715,
+        3.957244873046875,
+        7.822518825531006,
+        3.064690113067627,
+        6.9820733070373535,
+        11.521753311157227,
+        2.9253339767456055,
+        1.7284361124038696,
+        1.871512770652771,
+        1.2403063774108887
+      ]
+    }
+  ],
+  "base_height": {
+    "mean": 0.41621100902557373,
+    "p05": 0.3657900393009186,
+    "p95": 0.4450398087501526,
+    "min": 0.3538340628147125,
+    "max": 0.45728224515914917
+  },
+  "orientation": {
+    "roll_rad": {
+      "mean": -0.1284675972926168,
+      "p05": -0.25688187719513095,
+      "p95": 0.06572460599432661,
+      "min": -0.27598240186603507,
+      "max": 0.21357588211530887
+    },
+    "pitch_rad": {
+      "mean": -0.04854238151460632,
+      "p05": -0.17188014338967564,
+      "p95": 0.16361874517769642,
+      "min": -0.33520324856686634,
+      "max": 0.1820826160004485
+    },
+    "combined_tilt_over_20deg_seconds_per_episode": {
+      "mean": 0.38999999999999996,
+      "p05": 0.0,
+      "p95": 0.0,
+      "min": 0.0,
+      "max": 18.72
+    },
+    "combined_tilt_over_80deg_seconds_per_episode": {
+      "mean": 0.0,
+      "p05": 0.0,
+      "p95": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "wheel_speed_saturation": 0.09057291666666667,
+  "wheel_slip_ratio": {
+    "mean": 0.43787763497316623,
+    "p05": 0.0054109503848733306,
+    "p95": 2.400494309615534,
+    "min": 1.6018748549839756e-08,
+    "max": 8.839939832687378
+  },
+  "contact_duration": {
+    "per_wheel_fraction": [
+      0.997375,
+      0.9990208333333334,
+      0.9874583333333333,
+      0.9957916666666666
+    ],
+    "airborne_seconds_per_wheel_per_episode": {
+      "mean": 0.10177083333333335,
+      "p05": 0.0,
+      "p95": 0.2,
+      "min": 0.0,
+      "max": 3.04
+    },
+    "longest_contiguous_airborne_seconds_per_wheel": [
+      0.22,
+      0.02,
+      0.14,
+      0.08
+    ]
+  },
+  "torque_rms": [
+    4.151268482208252,
+    5.1716389656066895,
+    6.212891101837158,
+    6.393225193023682,
+    4.84099006652832,
+    5.735390663146973,
+    8.034623146057129,
+    3.5072832107543945,
+    6.84140682220459,
+    3.294198989868164,
+    6.1646952629089355,
+    10.944762229919434,
+    3.1368935108184814,
+    1.5121586322784424,
+    1.7685599327087402,
+    1.328972578048706
+  ],
+  "action_saturation": 0.14351822916666668,
+  "fall_rate": 0.0,
+  "stair_completion": null,
+  "elapsed_seconds": 99.99487257003784,
+  "protocol_sha256": "e1a3193c8fbceaa15df8a4a72452e58ea775c9d22da680851c8ca90752c306b0",
+  "per_terrain": {
+    "flat": {
+      "episodes": 48,
+      "no_failure_rate": 1.0,
+      "vx_vy_wz_rmse": [
+        0.03724933788180351,
+        0.05568856745958328,
+        0.1250690370798111
+      ],
+      "zero_drift_pass": true,
+      "PASS": true
+    }
+  },
+  "report_note": "ROUND4 flat-only M1 aggregation; no trajectory, validity mask, metric or gate changed."
+}

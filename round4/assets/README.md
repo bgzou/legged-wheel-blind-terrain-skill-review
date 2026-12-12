@@ -1,0 +1,1 @@
+ROUND4 review subset. Complete private evidence/checkpoints/50Hz NPZ remain on the training server. This subset contains only derived statistics, plots and own implementation code; no factory raw logs, checkpoint or NPZ. Source snapshot: PPO7f69780; guard optimization afterward is explicitly separate.

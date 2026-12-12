@@ -1,0 +1,39 @@
+{
+  "uses_existing_artifacts_only": true,
+  "eligible_episodes": 18153,
+  "excluded_low_command_episodes": 2651,
+  "eligible_physical_failures": 2575,
+  "excluded_low_command_physical_failures": 1511,
+  "excluded_fraction": 0.12742741780426842,
+  "physical_failure_rate_all_completed": 0.1964045375889252,
+  "physical_failure_rate_eligible_only": 0.14184983198369416,
+  "fraction_of_physical_failures_excluded": 0.36979931473323546,
+  "closed_windows": 115,
+  "decision_counts": {
+    "0": 93,
+    "1": 22
+  },
+  "reason_counts": {
+    "first_window_baseline": 60,
+    "hold_high_failure_rate": 14,
+    "no_change": 19,
+    "progress_gain": 22
+  },
+  "final_level_histogram": [
+    447,
+    678,
+    587,
+    336,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "pending_env_count": 56,
+  "notes": [
+    "Excluded episodes do not enter window medians/failure denominators; all physical failures still terminate and receive original penalties.",
+    "Whole-run counts include open cells from the final saved curriculum state; closed failure counts reconstructed by rounding 128*rate."
+  ]
+}

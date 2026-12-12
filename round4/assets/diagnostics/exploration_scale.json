@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "joint": "FL_hip",
+      "scale_rad": 0.25,
+      "M1_std": 0.19856497645378113,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.04964124411344528,
+      "M2_linear_noise_rad_before_filter": 0.125,
+      "noise_multiplier": 2.518067430267,
+      "M2_steady_linear_noise_after_EMA_rad": 0.06894474609319685
+    },
+    {
+      "joint": "FL_thigh",
+      "scale_rad": 0.75,
+      "M1_std": 0.049924664199352264,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.0374434981495142,
+      "M2_linear_noise_rad_before_filter": 0.375,
+      "noise_multiplier": 10.015089896317964,
+      "M2_steady_linear_noise_after_EMA_rad": 0.20683423827959058
+    },
+    {
+      "joint": "FL_calf",
+      "scale_rad": 0.85,
+      "M1_std": 0.08828938752412796,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.07504597939550876,
+      "M2_linear_noise_rad_before_filter": 0.425,
+      "noise_multiplier": 5.66319479635487,
+      "M2_steady_linear_noise_after_EMA_rad": 0.2344121367168693
+    },
+    {
+      "joint": "FR_hip",
+      "scale_rad": 0.25,
+      "M1_std": 0.18221282958984375,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.04555320739746094,
+      "M2_linear_noise_rad_before_filter": 0.125,
+      "noise_multiplier": 2.744043880584516,
+      "M2_steady_linear_noise_after_EMA_rad": 0.06894474609319685
+    },
+    {
+      "joint": "FR_thigh",
+      "scale_rad": 0.75,
+      "M1_std": 0.059712428599596024,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.04478432144969702,
+      "M2_linear_noise_rad_before_filter": 0.375,
+      "noise_multiplier": 8.373466156480909,
+      "M2_steady_linear_noise_after_EMA_rad": 0.20683423827959058
+    },
+    {
+      "joint": "FR_calf",
+      "scale_rad": 0.85,
+      "M1_std": 0.0982522964477539,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.08351445198059082,
+      "M2_linear_noise_rad_before_filter": 0.425,
+      "noise_multiplier": 5.088939577772385,
+      "M2_steady_linear_noise_after_EMA_rad": 0.2344121367168693
+    },
+    {
+      "joint": "RL_hip",
+      "scale_rad": 0.25,
+      "M1_std": 0.18305127322673798,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.045762818306684494,
+      "M2_linear_noise_rad_before_filter": 0.125,
+      "noise_multiplier": 2.731475128177179,
+      "M2_steady_linear_noise_after_EMA_rad": 0.06894474609319685
+    },
+    {
+      "joint": "RL_thigh",
+      "scale_rad": 0.75,
+      "M1_std": 0.033852849155664444,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.025389636866748333,
+      "M2_linear_noise_rad_before_filter": 0.375,
+      "noise_multiplier": 14.769805569417995,
+      "M2_steady_linear_noise_after_EMA_rad": 0.20683423827959058
+    },
+    {
+      "joint": "RL_calf",
+      "scale_rad": 0.85,
+      "M1_std": 0.23662149906158447,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.2011282742023468,
+      "M2_linear_noise_rad_before_filter": 0.425,
+      "noise_multiplier": 2.1130793354912654,
+      "M2_steady_linear_noise_after_EMA_rad": 0.2344121367168693
+    },
+    {
+      "joint": "RR_hip",
+      "scale_rad": 0.25,
+      "M1_std": 0.2820916175842285,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.07052290439605713,
+      "M2_linear_noise_rad_before_filter": 0.125,
+      "noise_multiplier": 1.7724737951517016,
+      "M2_steady_linear_noise_after_EMA_rad": 0.06894474609319685
+    },
+    {
+      "joint": "RR_thigh",
+      "scale_rad": 0.75,
+      "M1_std": 0.0341477133333683,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.025610785000026226,
+      "M2_linear_noise_rad_before_filter": 0.375,
+      "noise_multiplier": 14.642268872258933,
+      "M2_steady_linear_noise_after_EMA_rad": 0.20683423827959058
+    },
+    {
+      "joint": "RR_calf",
+      "scale_rad": 0.85,
+      "M1_std": 0.20281900465488434,
+      "M2_reset_std": 0.5,
+      "M1_linear_noise_rad_before_filter": 0.17239615395665167,
+      "M2_linear_noise_rad_before_filter": 0.425,
+      "noise_multiplier": 2.465252212684887,
+      "M2_steady_linear_noise_after_EMA_rad": 0.2344121367168693
+    }
+  ],
+  "note": "Linear Gaussian noise before action/soft-limit clipping, not measured actual q; potential confound, not causal proof."
+}

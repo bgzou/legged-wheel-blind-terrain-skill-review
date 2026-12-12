@@ -1,0 +1,321 @@
+{
+  "eval_run": "round4_M2_envelope_eval399",
+  "train_run": "round4_M2_envelope",
+  "PASS": false,
+  "checkpoint_sha256": "ad50dc37d124bdb7b0f247553145c2d4e84ca8c2b98b2b58361e6c61e9726f79",
+  "extra_sim_steps": 0,
+  "extra_updates": 0,
+  "quaternion_order": "xyzw",
+  "per_terrain": {
+    "flat": {
+      "successes": 48,
+      "episodes": 48,
+      "physical_failures": 0,
+      "unfinished_timeouts": 0,
+      "body_vx_mean": 0.003583568846806884,
+      "approach_body_vx_mean": 0.08616691827774048,
+      "approach_vx_below_005_fraction": 0.37955498226378587,
+      "end_base_dx_median": -0.07687562704086304,
+      "pitch_deg_p05_p95": [
+        -8.066270179164059,
+        -0.44479063229997307
+      ],
+      "max_cap_seconds": 19.5,
+      "max_stall_seconds": 0.7000000000000001,
+      "per_wheel_airborne_world_rise_2cm_proxy_fraction": [
+        0.00075,
+        0.0,
+        0.0,
+        0.0017083333333333334
+      ],
+      "leg_offset_abs_p95_rad": [
+        0.5961719844937324,
+        0.5250548231601715,
+        0.827582368850708,
+        0.8094489138126374,
+        0.7975494890660048,
+        0.4106142961978912,
+        0.8099578074216842,
+        0.8973414206504822,
+        0.4697907501459121,
+        0.5444080283045768,
+        0.5715320014953613,
+        0.9956337428092957
+      ]
+    },
+    "random_rough": {
+      "successes": 48,
+      "episodes": 48,
+      "physical_failures": 0,
+      "unfinished_timeouts": 0,
+      "body_vx_mean": 0.2888457477092743,
+      "approach_body_vx_mean": 0.2997327446937561,
+      "approach_vx_below_005_fraction": 0.0019518145776151266,
+      "end_base_dx_median": 3.6040267944335938,
+      "pitch_deg_p05_p95": [
+        -2.2248307238395233,
+        4.724234967440569
+      ],
+      "max_cap_seconds": 9.98,
+      "max_stall_seconds": 0.34,
+      "per_wheel_airborne_world_rise_2cm_proxy_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "leg_offset_abs_p95_rad": [
+        0.46004243683815,
+        0.5491136091947556,
+        0.3143578195571898,
+        0.1904714397639036,
+        0.47044992029666904,
+        0.3684697532653808,
+        0.319755556344986,
+        0.4331955099105835,
+        0.4960507416725158,
+        0.25838221210241313,
+        0.268593362569809,
+        0.4495088839530944
+      ]
+    },
+    "boxes": {
+      "successes": 0,
+      "episodes": 48,
+      "physical_failures": 4,
+      "unfinished_timeouts": 44,
+      "body_vx_mean": 0.0744759738445282,
+      "approach_body_vx_mean": 0.053513333201408386,
+      "approach_vx_below_005_fraction": 0.776640375901997,
+      "end_base_dx_median": 1.3505045175552368,
+      "pitch_deg_p05_p95": [
+        -4.60737022191062,
+        2.891115437954205
+      ],
+      "max_cap_seconds": 17.28,
+      "max_stall_seconds": 14.02,
+      "per_wheel_airborne_world_rise_2cm_proxy_fraction": [
+        0.000454594653100985,
+        0.0,
+        0.0,
+        0.0015153155103366164
+      ],
+      "leg_offset_abs_p95_rad": [
+        0.38236914467811584,
+        0.5154815617203713,
+        0.40936764717102037,
+        0.1596238499991593,
+        0.42370883703231815,
+        0.3846658253669738,
+        0.2604832052290436,
+        0.37302494287490845,
+        0.3764650726318359,
+        0.2562146422564983,
+        0.18763231992721557,
+        0.4113454008102416
+      ]
+    },
+    "slope_up": {
+      "successes": 0,
+      "episodes": 48,
+      "physical_failures": 0,
+      "unfinished_timeouts": 48,
+      "body_vx_mean": 0.23512141406536102,
+      "approach_body_vx_mean": 0.23109929263591766,
+      "approach_vx_below_005_fraction": 0.0,
+      "end_base_dx_median": 4.850981712341309,
+      "pitch_deg_p05_p95": [
+        -13.487228274084744,
+        2.146059122660218
+      ],
+      "max_cap_seconds": 14.98,
+      "max_stall_seconds": 0.06,
+      "per_wheel_airborne_world_rise_2cm_proxy_fraction": [
+        0.0015,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "leg_offset_abs_p95_rad": [
+        0.38374047842621795,
+        0.5181305307149887,
+        0.3071349287033079,
+        0.10229936610162256,
+        0.4375909763574601,
+        0.3245173299312591,
+        0.3284763439595699,
+        0.5835104846954345,
+        0.4845660173892974,
+        0.31073185886442656,
+        0.1612541264295578,
+        0.39815970301628106
+      ]
+    },
+    "slope_down": {
+      "successes": 48,
+      "episodes": 48,
+      "physical_failures": 0,
+      "unfinished_timeouts": 0,
+      "body_vx_mean": 0.3825138807296753,
+      "approach_body_vx_mean": 0.4012431800365448,
+      "approach_vx_below_005_fraction": 0.0,
+      "end_base_dx_median": 5.702829360961914,
+      "pitch_deg_p05_p95": [
+        1.036305270599557,
+        11.91930056748761
+      ],
+      "max_cap_seconds": 12.08,
+      "max_stall_seconds": 0.06,
+      "per_wheel_airborne_world_rise_2cm_proxy_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "leg_offset_abs_p95_rad": [
+        0.4154150132536888,
+        0.5851658868789673,
+        0.31208093404769877,
+        0.22900983593612906,
+        0.4407473559677601,
+        0.375616499185562,
+        0.2815938196182251,
+        0.37929629325866693,
+        0.5233326041698455,
+        0.2193608404248953,
+        0.25655106067657474,
+        0.4492222720384597
+      ]
+    }
+  },
+  "curriculum": {
+    "first": {
+      "mean_level": 0.4833984375,
+      "frozen_cells": 0,
+      "closed_windows": 0,
+      "up": 0,
+      "down": 0
+    },
+    "last": {
+      "mean_level": 0.24072265625,
+      "frozen_cells": 0,
+      "closed_windows": 121,
+      "up": 929,
+      "down": 10207
+    },
+    "mean_level_min": 0.22216796875,
+    "mean_level_max": 0.48388671875,
+    "coarse_time_samples": [
+      {
+        "iteration": 0,
+        "mean_level": 0.4833984375,
+        "frozen_cells": 0,
+        "closed_windows": 0,
+        "up": 0,
+        "down": 0
+      },
+      {
+        "iteration": 50,
+        "mean_level": 0.4833984375,
+        "frozen_cells": 0,
+        "closed_windows": 0,
+        "up": 0,
+        "down": 0
+      },
+      {
+        "iteration": 100,
+        "mean_level": 0.47802734375,
+        "frozen_cells": 0,
+        "closed_windows": 11,
+        "up": 23,
+        "down": 157
+      },
+      {
+        "iteration": 150,
+        "mean_level": 0.27587890625,
+        "frozen_cells": 0,
+        "closed_windows": 41,
+        "up": 164,
+        "down": 1613
+      },
+      {
+        "iteration": 200,
+        "mean_level": 0.2255859375,
+        "frozen_cells": 0,
+        "closed_windows": 55,
+        "up": 352,
+        "down": 3239
+      },
+      {
+        "iteration": 250,
+        "mean_level": 0.228515625,
+        "frozen_cells": 0,
+        "closed_windows": 76,
+        "up": 574,
+        "down": 5305
+      },
+      {
+        "iteration": 300,
+        "mean_level": 0.2255859375,
+        "frozen_cells": 0,
+        "closed_windows": 90,
+        "up": 706,
+        "down": 6936
+      },
+      {
+        "iteration": 350,
+        "mean_level": 0.22900390625,
+        "frozen_cells": 0,
+        "closed_windows": 104,
+        "up": 822,
+        "down": 8582
+      }
+    ]
+  },
+  "failed_gates": {
+    "flat_zero_drift": {
+      "value": false,
+      "pass": false
+    },
+    "random_rough_cap": {
+      "value": 9.98,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "boxes_success": {
+      "value": 0.0,
+      "minimum": 0.8,
+      "pass": false
+    },
+    "boxes_velocity": {
+      "value": 0.2579467296600342,
+      "maximum": 0.25,
+      "pass": false
+    },
+    "boxes_cap": {
+      "value": 17.28,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "boxes_stall": {
+      "value": 14.02,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "slope_up_success": {
+      "value": 0.0,
+      "minimum": 0.8,
+      "pass": false
+    },
+    "slope_up_cap": {
+      "value": 14.98,
+      "maximum": 2.0,
+      "pass": false
+    },
+    "slope_down_cap": {
+      "value": 12.08,
+      "maximum": 2.0,
+      "pass": false
+    }
+  }
+}

@@ -1,0 +1,2 @@
+请审阅同一个公开仓库的新ROUND4：https://github.com/bgzou/legged-wheel-blind-terrain-skill-review/tree/main/round4
+按00_READ_ME_FIRST→01_PROMPT_FOR_GPT→02_CONTEXT_BRIEF→03_EVIDENCE_MAP→04_OPEN_QUESTIONS阅读。课程V2已实现、M2总800更新已完成仍FAIL；请一次交全D1–D6完整可执行方案。不能改原门，不能泛泛说加训练。只选下一项≤400更新单变量实验，给参数/补丁/命令/停止/回退；每个结论指证据并区分实测与推断。重点裁决扩大scale后的std=.5、课程覆盖/冻结、受限进度奖励与flat yaw遗忘。不需要原厂raw日志或checkpoint，本包派生数据已足够读现状。

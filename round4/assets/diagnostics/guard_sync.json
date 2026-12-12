@@ -1,0 +1,26 @@
+{
+  "PASS": true,
+  "results": {
+    "cpu": {
+      "nan_inf_names_preserved": true,
+      "first_bad_frame_captured": true,
+      "bad_gradient_blocked_before_mutation": true
+    },
+    "cuda": {
+      "nan_inf_names_preserved": true,
+      "first_bad_frame_captured": true,
+      "bad_gradient_blocked_before_mutation": true
+    },
+    "microbenchmark": {
+      "envs": 4096,
+      "tensor_count": 28,
+      "calls": 100,
+      "warmup_calls": 10,
+      "legacy_ms_per_check": 1.2439861614257097,
+      "optimized_ms_per_check": 0.9907518606632948,
+      "guard_only_speedup": 1.2555981076764045,
+      "end_to_end_training_speedup_measured": false
+    }
+  },
+  "optimization_used_in_recorded_PPO": false
+}
