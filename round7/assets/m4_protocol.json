@@ -1,0 +1,28 @@
+{
+  "version": "M4 unified seven-terrain protocol, implemented 2026-12-13 from taskbook V2 D7.3",
+  "seeds": [1701, 2701, 3701],
+  "episodes_per_seed_per_terrain": 16,
+  "M4": {
+    "terrains": ["flat", "random_rough", "boxes", "slope_up", "slope_down", "stairs_up", "stairs_down"],
+    "stairs_heights": [0.10, 0.12, 0.14, 0.16],
+    "overall_stair_height": 0.12,
+    "overall_success_min": 0.90,
+    "stairs_12cm_min": 0.80,
+    "flat_degradation_max": 1.05,
+    "m1_flat_rmse": [0.037251, 0.055690, 0.125070],
+    "success": "identical to M2/M3 heldout criteria: all four wheel centers past the exit line, upright <=20deg, sustained 30 policy samples, no prior failure, command [0.30,0,0]",
+    "per_terrain_report": ["success_rate", "planar_RMSE", "max_cap_seconds", "max_stall_seconds", "torque_rms_max"],
+    "gates": {
+      "overall_success": "mean success over the seven categories (stairs taken at 0.12) >= 0.90",
+      "stairs_up_12cm": ">= 0.80",
+      "stairs_down_12cm": ">= 0.80",
+      "stairs_10cm": ">= 0.80 each direction",
+      "flat": "no-failure >= 0.90 and vx/vy/wz RMSE <= 1.05x the frozen M1 values",
+      "nonflat_success": ">= 0.80 each non-stair terrain",
+      "note": "cap/stall are reported per terrain and not part of the M4 gate text; torque and wheel speed are reported as anomaly checks"
+    },
+    "command": [0.30, 0.0, 0.0],
+    "heldout_difficulty_range": [0.15, 0.55],
+    "randomization": "DR/noise disabled; fixed seed-specific heldout geometry, material and initial offsets"
+  }
+}

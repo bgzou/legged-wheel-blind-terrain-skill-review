@@ -1,0 +1,71 @@
+{
+  "strata": {
+    "d0.47": {
+      "n": 17,
+      "success": 8,
+      "classes": {
+        "SUCCESS": 8,
+        "F2_stall_at_row3": 3,
+        "TERMINATED": 3,
+        "F0_no_row1": 2,
+        "F3_stall_at_row4": 1
+      }
+    },
+    "d0.31": {
+      "n": 11,
+      "success": 10,
+      "classes": {
+        "SUCCESS": 10,
+        "TERMINATED": 1
+      }
+    },
+    "d0.23": {
+      "n": 6,
+      "success": 4,
+      "classes": {
+        "F0_no_row1": 1,
+        "SUCCESS": 4,
+        "F3_stall_at_row4": 1
+      }
+    },
+    "d0.39": {
+      "n": 12,
+      "success": 11,
+      "classes": {
+        "SUCCESS": 11,
+        "F2_stall_at_row3": 1
+      }
+    },
+    "d0.15": {
+      "n": 11,
+      "success": 11,
+      "classes": {
+        "SUCCESS": 11
+      }
+    },
+    "d0.55": {
+      "n": 7,
+      "success": 2,
+      "classes": {
+        "SUCCESS": 2,
+        "TERMINATED": 4,
+        "F1_stall_at_row2": 1
+      }
+    }
+  },
+  "classes": {
+    "SUCCESS": 46,
+    "F2_stall_at_row3": 4,
+    "F0_no_row1": 3,
+    "TERMINATED": 8,
+    "F3_stall_at_row4": 2,
+    "F1_stall_at_row2": 1
+  },
+  "block_reasons": {
+    "mixed": 121,
+    "front_blocked": 50,
+    "on_top_slow": 13,
+    "rear_blocked": 9
+  },
+  "origin_check_max": 0.485
+}

@@ -1,0 +1,23 @@
+{
+  "version": "M2/M3 preregistered before first M2 training, extends frozen M1 protocol without changing M1 gates",
+  "seeds": [1701, 2701, 3701],
+  "episodes_per_seed_per_terrain": 16,
+  "M2": {
+    "terrains": ["flat", "random_rough", "boxes", "slope_up", "slope_down"],
+    "success": "nonflat: all four wheels cross exit plus 0.086m, stay within tile lateral bounds and <=20degree tilt continuously 0.6s; slopes require wheel center z within .035m of actual exit floor +.086. No failure before completion. Rough/boxes exit relative x3.0m; straight slopes x5.0m. Flat retains original full20s M1 evaluation.",
+    "command_nonflat": [0.30, 0.0, 0.0],
+    "heldout_difficulty_range": [0.15, 0.55],
+    "per_terrain_gate": {"success_rate_min": 0.80, "planar_velocity_RMSE_max": 0.25, "max_contiguous_cap_seconds": 2.0, "max_contiguous_stall_seconds": 2.0},
+    "stall": "within valid task window: command vx>=.1, body vx<.02m/s, >=2 supporting wheel contacts. Report all stalls; fail >2s on nonflat obstacle/ramp course.",
+    "flat_retention": "original M1 protocol and gates, unchanged"
+  },
+  "M3": {
+    "terrains": ["stairs_up", "stairs_down"],
+    "heights": [0.10, 0.12],
+    "success": "all4 wheel centers past exit x3.0m+radius and within .035m of exact platform floor+.086m, upright<=20deg, sustained30 policy samples (.6s), no prior failure",
+    "gates": {"0.10": 0.80, "0.12": 0.70},
+    "command": [0.30, 0.0, 0.0]
+  },
+  "heldout_friction": [[0.45,0.30],[0.55,0.40],[0.65,0.50]],
+  "randomization": "DR/noise disabled; fixed seed-specific heldout geometry, material and initial offsets; no resampling of physics during episode"
+}

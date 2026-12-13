@@ -1,0 +1,426 @@
+{
+  "seed": 9101,
+  "terrain": "boxes",
+  "episodes": 32,
+  "success": 16,
+  "failed": 4,
+  "no_failure_episode_rate": 0.875,
+  "max_cap_seconds": 9.14,
+  "max_stall_seconds": 2.92,
+  "rmse_vx_vy_wz": [
+    0.1791028529405594,
+    0.10797519981861115,
+    0.16699710488319397
+  ],
+  "rows_all4_hist": {
+    "0": 2,
+    "1": 3,
+    "2": 5,
+    "3": 8,
+    "4": 14
+  },
+  "rows_hist_by_level": {
+    "0": {
+      "0": 0,
+      "1": 0,
+      "2": 2,
+      "3": 0,
+      "4": 6
+    },
+    "1": {
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 3
+    },
+    "2": {
+      "0": 1,
+      "1": 3,
+      "2": 0,
+      "3": 3,
+      "4": 1
+    },
+    "3": {
+      "0": 0,
+      "1": 0,
+      "2": 3,
+      "3": 0,
+      "4": 1
+    },
+    "4": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 5,
+      "4": 0
+    },
+    "5": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 3
+    }
+  },
+  "episodes_detail": [
+    {
+      "env": 0,
+      "level": 2,
+      "steps": 936,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.253,
+      "longest_cap": 0.44,
+      "longest_stall": 0.24
+    },
+    {
+      "env": 1,
+      "level": 4,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 3,
+      "max_x_min": 3.054,
+      "longest_cap": 0.18,
+      "longest_stall": 2.06
+    },
+    {
+      "env": 2,
+      "level": 2,
+      "steps": 805,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 3,
+      "max_x_min": 3.115,
+      "longest_cap": 0.42,
+      "longest_stall": 0.36
+    },
+    {
+      "env": 3,
+      "level": 3,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 2,
+      "max_x_min": 2.737,
+      "longest_cap": 0.32,
+      "longest_stall": 1.8
+    },
+    {
+      "env": 4,
+      "level": 5,
+      "steps": 791,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.29,
+      "longest_cap": 0.3,
+      "longest_stall": 0.18
+    },
+    {
+      "env": 5,
+      "level": 0,
+      "steps": 749,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.278,
+      "longest_cap": 0.46,
+      "longest_stall": 0.16
+    },
+    {
+      "env": 6,
+      "level": 0,
+      "steps": 569,
+      "goal": false,
+      "failed": true,
+      "rows_all4": 2,
+      "max_x_min": 2.461,
+      "longest_cap": 0.54,
+      "longest_stall": 0.42
+    },
+    {
+      "env": 7,
+      "level": 0,
+      "steps": 746,
+      "goal": false,
+      "failed": true,
+      "rows_all4": 2,
+      "max_x_min": 2.453,
+      "longest_cap": 1.48,
+      "longest_stall": 1.4
+    },
+    {
+      "env": 8,
+      "level": 0,
+      "steps": 767,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.215,
+      "longest_cap": 0.0,
+      "longest_stall": 0.02
+    },
+    {
+      "env": 9,
+      "level": 0,
+      "steps": 948,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.291,
+      "longest_cap": 1.1,
+      "longest_stall": 0.4
+    },
+    {
+      "env": 10,
+      "level": 1,
+      "steps": 705,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.265,
+      "longest_cap": 0.24,
+      "longest_stall": 0.36
+    },
+    {
+      "env": 11,
+      "level": 4,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 3,
+      "max_x_min": 2.776,
+      "longest_cap": 0.38,
+      "longest_stall": 0.5
+    },
+    {
+      "env": 12,
+      "level": 4,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 3,
+      "max_x_min": 2.772,
+      "longest_cap": 0.32,
+      "longest_stall": 0.68
+    },
+    {
+      "env": 13,
+      "level": 3,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 2,
+      "max_x_min": 2.729,
+      "longest_cap": 0.44,
+      "longest_stall": 1.66
+    },
+    {
+      "env": 14,
+      "level": 5,
+      "steps": 713,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.228,
+      "longest_cap": 0.08,
+      "longest_stall": 0.18
+    },
+    {
+      "env": 15,
+      "level": 2,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 1,
+      "max_x_min": 2.122,
+      "longest_cap": 0.9,
+      "longest_stall": 0.88
+    },
+    {
+      "env": 16,
+      "level": 0,
+      "steps": 841,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.285,
+      "longest_cap": 0.48,
+      "longest_stall": 0.3
+    },
+    {
+      "env": 17,
+      "level": 3,
+      "steps": 830,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.311,
+      "longest_cap": 0.28,
+      "longest_stall": 0.38
+    },
+    {
+      "env": 18,
+      "level": 2,
+      "steps": 560,
+      "goal": false,
+      "failed": true,
+      "rows_all4": 1,
+      "max_x_min": 2.031,
+      "longest_cap": 0.62,
+      "longest_stall": 0.36
+    },
+    {
+      "env": 19,
+      "level": 5,
+      "steps": 772,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.257,
+      "longest_cap": 0.12,
+      "longest_stall": 0.0
+    },
+    {
+      "env": 20,
+      "level": 4,
+      "steps": 834,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 3,
+      "max_x_min": 3.11,
+      "longest_cap": 0.0,
+      "longest_stall": 0.42
+    },
+    {
+      "env": 21,
+      "level": 2,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 3,
+      "max_x_min": 3.182,
+      "longest_cap": 0.46,
+      "longest_stall": 0.74
+    },
+    {
+      "env": 22,
+      "level": 1,
+      "steps": 730,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.274,
+      "longest_cap": 0.0,
+      "longest_stall": 0.22
+    },
+    {
+      "env": 23,
+      "level": 0,
+      "steps": 859,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.296,
+      "longest_cap": 0.94,
+      "longest_stall": 0.34
+    },
+    {
+      "env": 24,
+      "level": 3,
+      "steps": 663,
+      "goal": false,
+      "failed": true,
+      "rows_all4": 2,
+      "max_x_min": 2.418,
+      "longest_cap": 0.48,
+      "longest_stall": 1.06
+    },
+    {
+      "env": 25,
+      "level": 2,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 0,
+      "max_x_min": 1.461,
+      "longest_cap": 9.14,
+      "longest_stall": 1.34
+    },
+    {
+      "env": 26,
+      "level": 4,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 3,
+      "max_x_min": 2.778,
+      "longest_cap": 0.5,
+      "longest_stall": 0.74
+    },
+    {
+      "env": 27,
+      "level": 1,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 0,
+      "max_x_min": 1.667,
+      "longest_cap": 0.16,
+      "longest_stall": 2.0
+    },
+    {
+      "env": 28,
+      "level": 2,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 3,
+      "max_x_min": 2.816,
+      "longest_cap": 0.26,
+      "longest_stall": 1.18
+    },
+    {
+      "env": 29,
+      "level": 1,
+      "steps": 716,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.247,
+      "longest_cap": 0.36,
+      "longest_stall": 0.0
+    },
+    {
+      "env": 30,
+      "level": 2,
+      "steps": 1000,
+      "goal": false,
+      "failed": false,
+      "rows_all4": 1,
+      "max_x_min": 2.207,
+      "longest_cap": 0.64,
+      "longest_stall": 2.92
+    },
+    {
+      "env": 31,
+      "level": 0,
+      "steps": 875,
+      "goal": true,
+      "failed": false,
+      "rows_all4": 4,
+      "max_x_min": 3.279,
+      "longest_cap": 0.52,
+      "longest_stall": 0.6
+    }
+  ],
+  "elapsed_seconds": 33.73892381321639,
+  "checkpoint": "/root/gpufree-data/as2w/work/as2w_blind/outputs/checkpoints/a2_dagger_D/model_399.pt",
+  "checkpoint_sha256": "348ee5a7b0e7130ef5df453c717e32a18452db9a129b417e1507d805e6e9491f",
+  "wheel_action_scale": 1.0,
+  "base_height_mean": 0.4105861186981201,
+  "wheel_target_saturation": 0.03355649604144624
+}

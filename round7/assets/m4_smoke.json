@@ -1,0 +1,378 @@
+{
+  "stage": "M4",
+  "checkpoint": "outputs/checkpoints/t63_slopedemo400/model_399.pt",
+  "checkpoint_sha256": "a83abc995c329b3f59794e4285253c302e15c17a1520adeddfc9cf42b291a519",
+  "seeds": [
+    1701
+  ],
+  "episodes_per_terrain": 48,
+  "full_episode_duration_s": 20,
+  "success_rate": 0.5625,
+  "no_failure_rate": 0.90625,
+  "vx_vy_wz_rmse": [
+    0.1582491546869278,
+    0.052852071821689606,
+    0.12569262087345123
+  ],
+  "gate": {
+    "flat_degradation": {
+      "value": {
+        "vx": 0.8835123181343079,
+        "vy": 1.0396777391433716,
+        "wz": 1.1675331592559814
+      },
+      "maximum": 1.05,
+      "pass": false
+    },
+    "flat_success": {
+      "value": 1.0,
+      "minimum": 0.9,
+      "pass": true
+    },
+    "boxes_success": {
+      "value": 0.125,
+      "minimum": 0.8,
+      "pass": false
+    },
+    "overall_success": {
+      "value": 0.5625,
+      "minimum": 0.9,
+      "pass": false
+    }
+  },
+  "PASS": false,
+  "per_seed": [
+    {
+      "seed": 1701,
+      "terrain": "flat",
+      "height": null,
+      "episodes": 16,
+      "no_failure_episode_rate": 1.0,
+      "task_success_rate": 1.0,
+      "goal_reached": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "max_cap_seconds": 19.84,
+      "max_stall_seconds": 0.18,
+      "rmse_vx_vy_wz": [
+        0.032911717891693115,
+        0.057899653911590576,
+        0.14602337777614594
+      ],
+      "zero_command": [
+        {
+          "env": 0,
+          "mean_speed_last_10s": 0.0004939530626870692,
+          "displacement_last_10s": 0.0012312567560002208,
+          "yaw_change_last_10s": 0.0031146624352240554,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 1,
+          "mean_speed_last_10s": 0.0005411484744399786,
+          "displacement_last_10s": 0.0010910731507465243,
+          "yaw_change_last_10s": 0.004141532140435555,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 2,
+          "mean_speed_last_10s": 0.0004601437540259212,
+          "displacement_last_10s": 0.0009241030784323812,
+          "yaw_change_last_10s": 0.003150809793853196,
+          "failed": false,
+          "pass": true
+        },
+        {
+          "env": 3,
+          "mean_speed_last_10s": 0.0006085706409066916,
+          "displacement_last_10s": 0.0010296291438862681,
+          "yaw_change_last_10s": 0.004608864151815689,
+          "failed": false,
+          "pass": true
+        }
+      ],
+      "zero_drift_pass": true,
+      "failed_episodes": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "episode_steps": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "elapsed_seconds": 90.2041833717376,
+      "checkpoint": "/root/gpufree-data/as2w/work/as2w_blind/outputs/checkpoints/t63_slopedemo400/model_399.pt",
+      "checkpoint_sha256": "a83abc995c329b3f59794e4285253c302e15c17a1520adeddfc9cf42b291a519",
+      "standard_DR": false,
+      "base_height_mean": 0.4085882604122162,
+      "wheel_target_saturation": 0.0928125,
+      "torque_rms": [
+        6.05279016494751,
+        4.861127853393555,
+        7.773759365081787,
+        6.204896926879883,
+        4.330985069274902,
+        5.739560127258301,
+        7.483528137207031,
+        3.8002073764801025,
+        4.920119285583496,
+        4.981765270233154,
+        5.21134614944458,
+        8.785662651062012,
+        3.1550378799438477,
+        1.4393903017044067,
+        1.9045614004135132,
+        1.1617366075515747
+      ]
+    },
+    {
+      "seed": 1701,
+      "terrain": "boxes",
+      "height": null,
+      "episodes": 16,
+      "no_failure_episode_rate": 0.8125,
+      "task_success_rate": 0.125,
+      "goal_reached": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "max_cap_seconds": 13.38,
+      "max_stall_seconds": 11.68,
+      "rmse_vx_vy_wz": [
+        0.22883754968643188,
+        0.04643191769719124,
+        0.09746377170085907
+      ],
+      "zero_command": [],
+      "zero_drift_pass": true,
+      "failed_episodes": [
+        false,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "episode_steps": [
+        1000,
+        1000,
+        370,
+        1000,
+        583,
+        629,
+        1000,
+        1000,
+        611,
+        1000,
+        1000,
+        837,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "elapsed_seconds": 90.64800081867725,
+      "checkpoint": "/root/gpufree-data/as2w/work/as2w_blind/outputs/checkpoints/t63_slopedemo400/model_399.pt",
+      "checkpoint_sha256": "a83abc995c329b3f59794e4285253c302e15c17a1520adeddfc9cf42b291a519",
+      "standard_DR": false,
+      "base_height_mean": 0.3954644203186035,
+      "wheel_target_saturation": 0.15702066999287242,
+      "torque_rms": [
+        4.188811779022217,
+        10.151694297790527,
+        8.89190673828125,
+        6.44954776763916,
+        9.204917907714844,
+        9.632964134216309,
+        7.6656622886657715,
+        9.670024871826172,
+        11.91033935546875,
+        4.924432277679443,
+        8.29312801361084,
+        6.731438636779785,
+        2.1033685207366943,
+        3.6508419513702393,
+        3.5590806007385254,
+        2.4523417949676514
+      ]
+    }
+  ],
+  "base_height": {
+    "mean": 0.4024568200111389,
+    "p05": 0.2918374836444855,
+    "p95": 0.4471755623817444,
+    "min": 0.1234482154250145,
+    "max": 0.4623027741909027
+  },
+  "orientation": {
+    "roll_rad": {
+      "mean": -0.14028969309673978,
+      "p05": -0.2645337285694675,
+      "p95": 0.08878651887137448,
+      "min": -1.4294850155432635,
+      "max": 0.2081798657365495
+    },
+    "pitch_rad": {
+      "mean": -0.03216003764872712,
+      "p05": -0.1710378503416788,
+      "p95": 0.0910399166804103,
+      "min": -0.39717306339826886,
+      "max": 0.5776956203097603
+    },
+    "combined_tilt_over_20deg_seconds_per_episode": {
+      "mean": 0.18875000000000003,
+      "p05": 0.0,
+      "p95": 1.2879999999999994,
+      "min": 0.0,
+      "max": 2.94
+    },
+    "combined_tilt_over_80deg_seconds_per_episode": {
+      "mean": 0.000625,
+      "p05": 0.0,
+      "p95": 0.0,
+      "min": 0.0,
+      "max": 0.02
+    }
+  },
+  "wheel_speed_saturation": 0.12281052281052281,
+  "wheel_slip_ratio": {
+    "mean": 0.7097501693658448,
+    "p05": 0.0101586933774371,
+    "p95": 3.6799415925518906,
+    "min": 0.0,
+    "max": 7.283528695555936
+  },
+  "contact_duration": {
+    "per_wheel_fraction": [
+      0.986979686979687,
+      0.9896103896103896,
+      0.9960705960705961,
+      0.9782883782883783
+    ],
+    "airborne_seconds_per_wheel_per_episode": {
+      "mean": 0.23015625,
+      "p05": 0.02,
+      "p95": 1.5519999999999994,
+      "min": 0.0,
+      "max": 4.5
+    },
+    "longest_contiguous_airborne_seconds_per_wheel": [
+      1.04,
+      1.56,
+      0.14,
+      0.84
+    ]
+  },
+  "torque_rms": [
+    5.264697074890137,
+    7.793478012084961,
+    8.314903259277344,
+    6.3203654289245605,
+    7.0413055419921875,
+    7.804182529449463,
+    7.569186687469482,
+    7.168121814727783,
+    8.89793872833252,
+    4.955068111419678,
+    6.826557636260986,
+    7.892745018005371,
+    2.714873790740967,
+    2.707582473754883,
+    2.8019092082977295,
+    1.8785154819488525
+  ],
+  "action_saturation": 0.10008741258741259,
+  "fall_rate": 0.09375,
+  "stair_completion": {},
+  "elapsed_seconds": 104.92656373977661,
+  "protocol_sha256": "ee537196ab81591e61cf644096976a70734afe5b7cb188f131a373f8348d8d91",
+  "per_terrain": {
+    "flat": {
+      "success_rate": 1.0,
+      "planar_RMSE": 0.06660029292106628,
+      "max_cap_seconds": 19.84,
+      "max_stall_seconds": 0.18,
+      "degradation_vs_m1": {
+        "vx": 0.8835123181343079,
+        "vy": 1.0396777391433716,
+        "wz": 1.1675331592559814
+      }
+    },
+    "boxes": {
+      "success_rate": 0.125,
+      "planar_RMSE": 0.23350103199481964,
+      "max_cap_seconds": 13.38,
+      "max_stall_seconds": 11.68
+    }
+  },
+  "overall_success": 0.5625
+}
