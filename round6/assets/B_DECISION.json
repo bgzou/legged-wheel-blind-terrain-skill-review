@@ -1,0 +1,40 @@
+{
+  "goal_id": "B_GO2W_OPEN_BASELINE_TRANSFER",
+  "status": "COMPLETE_PARTIAL",
+  "execution": "B_EXECUTION_COMPLETE",
+  "reproduced_native": false,
+  "native_trained_usd_asset": true,
+  "as2w_research_pass": false,
+  "as2w_m2_pass": false,
+  "real_robot": false,
+  "stages": {
+    "B0": "PASS",
+    "B1": "CONDITIONAL_PASS",
+    "B1b": "NOT_VALIDATED",
+    "B2": "PARTIAL_PASS",
+    "B3": "SKIPPED",
+    "B4": "SKIPPED",
+    "B5": "SKIPPED",
+    "B6": "NOT_RUN",
+    "B7": "SKIPPED",
+    "B8": "COMPLETE"
+  },
+  "upstream": {
+    "robot_lab": "26acb225aad129e222da7a34ba11f39e29b73e39",
+    "rl_sar": "376d42c9b128f963ab08579762d5a216a976ce39",
+    "pretrained_model_sha256": "eda0c490dfc75428fb6706d50924ebe2a91fca40ef21fae8747565699c81a2ac"
+  },
+  "native_candidate": {
+    "checkpoint": "go2w_b2/logs/rsl_rl/unitree_go2w_rough/2026-12-13_10-13-48_gnative601_4000b/model_3999.pt",
+    "sha256": "278ad6d9cf7676aa5968f980f1e52a1124dfce89c274615f7e3d29839abe068b",
+    "obs": 57,
+    "updates": 4000,
+    "scope": "B2 internal only; 57-dim, not an AS2-W candidate"
+  },
+  "dev_4000": {"flat": "24/24", "rough_survival": "144/144", "stairs_up_tilt_p95": 23.7, "stairs_down_tilt_p95": 37.2},
+  "blocker": null,
+  "next_experiment": "B3 AS2-W body with robot_lab recipe using stock URDF task (400), then B4 strict262 with backend control",
+  "budget": {"total": 1200, "spent": 174.1, "optional_total": 720, "optional_spent": 0, "gpu_min": 174.1},
+  "evidence": ["goal_B/B_FINAL_REPORT.md", "goal_B/B_ALL_GATES.csv", "goal_B/B2_native/B2_EXTENSION_4000.md", "goal_B/B2_native/B2_dev_4000b.json"],
+  "updated_at": "2026-12-13T11:50:00+08:00"
+}

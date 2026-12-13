@@ -1,0 +1,12 @@
+stage,run,flat,rough,boxes,up,down,boxes_cap,boxes_stall,up_cap,verdict,note
+A0,BC repro,n/a,n/a,0/32,n/a,n/a,n/a,n/a,n/a,PASS,closed-loop 0/32
+A0,expert 0.65,n/a,n/a,32/32,n/a,n/a,.88,.84,0/.1,PASS,teacher only
+A2,C,FAIL(.479),18/48,0/48,0/48,0/48,14.70,7.44,15.84,FAIL,
+A2,D,FAIL(.854),48/48,26/48,9/48,48/48,9.08,4.56,.02,FAIL_PARTIAL,best blind boxes
+A3,U-CAP400,PASS,48/48,2/48,39/48,48/48,11.58,12.14,8.46,FAIL_CAP,
+A6,R-FIXED,FAIL(.125),5/48,0/48,0/48,10/48,16.48,14.06,.52,FAIL,
+A6,R-CURR,FAIL(.833),11/48,0/48,0/48,22/48,11.08,10.84,15.22,FAIL,
+A7,constrained BC-anchor,PASS,47/48,15/48,7/48,0/48,11.46,10.16,.04,FAIL,down collapses
+A8,multi-teacher BC(D boxes),FAIL(.979/.170),48/48,5/48,18/48,48/48,11.86,11.30,12.52,FAIL,behavior averaging
+A9,separability probe,n/a,n/a,99.19% acc,n/a,n/a,n/a,n/a,n/a,PASS,262 separable boxes vs rough
+A10,multi-teacher BC(expert boxes),FAIL(.938/.154),30/48,3/48,13/48,48/48,14.22,12.74,.80,FAIL,privileged labels do not transfer

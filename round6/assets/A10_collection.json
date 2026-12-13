@@ -1,0 +1,16 @@
+{
+  "frames": 160000,
+  "steps": 313,
+  "envs": 2048,
+  "stride": 4,
+  "family_counts": {
+    "0": 104152,
+    "1": 31902,
+    "2": 23946
+  },
+  "teachers": {
+    "flat_rough_down": "round4_M2_windowV2_std_inherit_400 (B)",
+    "boxes": "t59_expert_box_1200 privileged 452, wheel x.65",
+    "up": "t51_retention400"
+  }
+}

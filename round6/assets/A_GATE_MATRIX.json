@@ -1,0 +1,1046 @@
+{
+  "A2_C": {
+    "checkpoint_sha256": "57f8e00f25c387406176bfe7a8ca5c413bb5d03857861aaa8c73becf1825704c",
+    "PASS": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 0.4791666666666667,
+        "pass": false
+      },
+      "flat_vx_rmse": {
+        "value": 0.2197464555501938,
+        "pass": false
+      },
+      "flat_vy_rmse": {
+        "value": 0.10353624075651169,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.33899667859077454,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": false,
+        "pass": false
+      },
+      "random_rough_success": {
+        "value": 0.375,
+        "pass": false
+      },
+      "random_rough_velocity": {
+        "value": 0.2496100217103958,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 4.38,
+        "pass": false
+      },
+      "random_rough_stall": {
+        "value": 13.64,
+        "pass": false
+      },
+      "boxes_success": {
+        "value": 0.0,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.25592362880706787,
+        "pass": false
+      },
+      "boxes_cap": {
+        "value": 14.700000000000001,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 7.44,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.0,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.28629371523857117,
+        "pass": false
+      },
+      "slope_up_cap": {
+        "value": 15.84,
+        "pass": false
+      },
+      "slope_up_stall": {
+        "value": 4.88,
+        "pass": false
+      },
+      "slope_down_success": {
+        "value": 0.0,
+        "pass": false
+      },
+      "slope_down_velocity": {
+        "value": 0.33591407537460327,
+        "pass": false
+      },
+      "slope_down_cap": {
+        "value": 1.98,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.0,
+        "pass": true
+      }
+    },
+    "per_terrain": {
+      "random_rough": {
+        "success_rate": 0.375,
+        "planar_RMSE": 0.2496100217103958,
+        "max_cap_seconds": 4.38,
+        "max_stall_seconds": 13.64
+      },
+      "boxes": {
+        "success_rate": 0.0,
+        "planar_RMSE": 0.25592362880706787,
+        "max_cap_seconds": 14.700000000000001,
+        "max_stall_seconds": 7.44
+      },
+      "slope_up": {
+        "success_rate": 0.0,
+        "planar_RMSE": 0.28629371523857117,
+        "max_cap_seconds": 15.84,
+        "max_stall_seconds": 4.88
+      },
+      "slope_down": {
+        "success_rate": 0.0,
+        "planar_RMSE": 0.33591407537460327,
+        "max_cap_seconds": 1.98,
+        "max_stall_seconds": 0.0
+      }
+    }
+  },
+  "A2_D": {
+    "checkpoint_sha256": "348ee5a7b0e7130ef5df453c717e32a18452db9a129b417e1507d805e6e9491f",
+    "PASS": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 0.8541666666666666,
+        "pass": false
+      },
+      "flat_vx_rmse": {
+        "value": 0.23315919935703278,
+        "pass": false
+      },
+      "flat_vy_rmse": {
+        "value": 0.15408173203468323,
+        "pass": false
+      },
+      "flat_wz_rmse": {
+        "value": 0.3216571807861328,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": false,
+        "pass": false
+      },
+      "random_rough_success": {
+        "value": 1.0,
+        "pass": true
+      },
+      "random_rough_velocity": {
+        "value": 0.17129811644554138,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 1.96,
+        "pass": true
+      },
+      "random_rough_stall": {
+        "value": 0.48,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.5416666666666666,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.224943146109581,
+        "pass": true
+      },
+      "boxes_cap": {
+        "value": 9.08,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 4.5600000000000005,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.1875,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.09493609517812729,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 0.02,
+        "pass": true
+      },
+      "slope_up_stall": {
+        "value": 0.06,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.108025923371315,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 0.0,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.0,
+        "pass": true
+      }
+    },
+    "per_terrain": {
+      "random_rough": {
+        "success_rate": 1.0,
+        "planar_RMSE": 0.17129811644554138,
+        "max_cap_seconds": 1.96,
+        "max_stall_seconds": 0.48
+      },
+      "boxes": {
+        "success_rate": 0.5416666666666666,
+        "planar_RMSE": 0.224943146109581,
+        "max_cap_seconds": 9.08,
+        "max_stall_seconds": 4.5600000000000005
+      },
+      "slope_up": {
+        "success_rate": 0.1875,
+        "planar_RMSE": 0.09493609517812729,
+        "max_cap_seconds": 0.02,
+        "max_stall_seconds": 0.06
+      },
+      "slope_down": {
+        "success_rate": 1.0,
+        "planar_RMSE": 0.108025923371315,
+        "max_cap_seconds": 0.0,
+        "max_stall_seconds": 0.0
+      }
+    }
+  },
+  "A3_UCAP": {
+    "checkpoint_sha256": "bd031d78e16f1928e1c70ee2390d6df0ca0b63c755bca254759d7b03a39ae274",
+    "PASS": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 1.0,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.03800484910607338,
+        "pass": true
+      },
+      "flat_vy_rmse": {
+        "value": 0.05543837323784828,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.13819806277751923,
+        "pass": true
+      },
+      "flat_zero_drift": {
+        "value": true,
+        "pass": true
+      },
+      "random_rough_success": {
+        "value": 1.0,
+        "pass": true
+      },
+      "random_rough_velocity": {
+        "value": 0.11256888508796692,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 0.06,
+        "pass": true
+      },
+      "random_rough_stall": {
+        "value": 0.28,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.041666666666666664,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.2483220249414444,
+        "pass": true
+      },
+      "boxes_cap": {
+        "value": 11.58,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 12.14,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.8125,
+        "pass": true
+      },
+      "slope_up_velocity": {
+        "value": 0.08639578521251678,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 8.46,
+        "pass": false
+      },
+      "slope_up_stall": {
+        "value": 0.0,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.09826579689979553,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 0.0,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.0,
+        "pass": true
+      }
+    },
+    "per_terrain": {
+      "random_rough": {
+        "success_rate": 1.0,
+        "planar_RMSE": 0.11256888508796692,
+        "max_cap_seconds": 0.06,
+        "max_stall_seconds": 0.28
+      },
+      "boxes": {
+        "success_rate": 0.041666666666666664,
+        "planar_RMSE": 0.2483220249414444,
+        "max_cap_seconds": 11.58,
+        "max_stall_seconds": 12.14
+      },
+      "slope_up": {
+        "success_rate": 0.8125,
+        "planar_RMSE": 0.08639578521251678,
+        "max_cap_seconds": 8.46,
+        "max_stall_seconds": 0.0
+      },
+      "slope_down": {
+        "success_rate": 1.0,
+        "planar_RMSE": 0.09826579689979553,
+        "max_cap_seconds": 0.0,
+        "max_stall_seconds": 0.0
+      }
+    }
+  },
+  "A6_FIXED": {
+    "checkpoint_sha256": "b4ded214bc469092864db333bf0448f9d658ef359647f86de1b6264aca26edc8",
+    "PASS": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 0.125,
+        "pass": false
+      },
+      "flat_vx_rmse": {
+        "value": 0.21685123443603516,
+        "pass": false
+      },
+      "flat_vy_rmse": {
+        "value": 0.1557813584804535,
+        "pass": false
+      },
+      "flat_wz_rmse": {
+        "value": 0.3602003753185272,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": false,
+        "pass": false
+      },
+      "random_rough_success": {
+        "value": 0.10416666666666667,
+        "pass": false
+      },
+      "random_rough_velocity": {
+        "value": 0.3199162483215332,
+        "pass": false
+      },
+      "random_rough_cap": {
+        "value": 19.04,
+        "pass": false
+      },
+      "random_rough_stall": {
+        "value": 11.44,
+        "pass": false
+      },
+      "boxes_success": {
+        "value": 0.0,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.2611061632633209,
+        "pass": false
+      },
+      "boxes_cap": {
+        "value": 16.48,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 14.06,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.0,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.3040589392185211,
+        "pass": false
+      },
+      "slope_up_cap": {
+        "value": 0.52,
+        "pass": true
+      },
+      "slope_up_stall": {
+        "value": 1.9000000000000001,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 0.20833333333333334,
+        "pass": false
+      },
+      "slope_down_velocity": {
+        "value": 0.19559423625469208,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 15.44,
+        "pass": false
+      },
+      "slope_down_stall": {
+        "value": 0.26,
+        "pass": true
+      }
+    },
+    "per_terrain": {
+      "random_rough": {
+        "success_rate": 0.10416666666666667,
+        "planar_RMSE": 0.3199162483215332,
+        "max_cap_seconds": 19.04,
+        "max_stall_seconds": 11.44
+      },
+      "boxes": {
+        "success_rate": 0.0,
+        "planar_RMSE": 0.2611061632633209,
+        "max_cap_seconds": 16.48,
+        "max_stall_seconds": 14.06
+      },
+      "slope_up": {
+        "success_rate": 0.0,
+        "planar_RMSE": 0.3040589392185211,
+        "max_cap_seconds": 0.52,
+        "max_stall_seconds": 1.9000000000000001
+      },
+      "slope_down": {
+        "success_rate": 0.20833333333333334,
+        "planar_RMSE": 0.19559423625469208,
+        "max_cap_seconds": 15.44,
+        "max_stall_seconds": 0.26
+      }
+    }
+  },
+  "A6_CURR": {
+    "checkpoint_sha256": "44dcc6be248718b7850b9202fe04ba4716e51891294a9d2fe6b7e6e225e4466e",
+    "PASS": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 0.8333333333333334,
+        "pass": false
+      },
+      "flat_vx_rmse": {
+        "value": 0.21342775225639343,
+        "pass": false
+      },
+      "flat_vy_rmse": {
+        "value": 0.09035223722457886,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.313096284866333,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": false,
+        "pass": false
+      },
+      "random_rough_success": {
+        "value": 0.22916666666666666,
+        "pass": false
+      },
+      "random_rough_velocity": {
+        "value": 0.17726656794548035,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 8.52,
+        "pass": false
+      },
+      "random_rough_stall": {
+        "value": 8.44,
+        "pass": false
+      },
+      "boxes_success": {
+        "value": 0.0,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.21792252361774445,
+        "pass": true
+      },
+      "boxes_cap": {
+        "value": 11.08,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 10.84,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.0,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.2472485452890396,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 15.22,
+        "pass": false
+      },
+      "slope_up_stall": {
+        "value": 15.38,
+        "pass": false
+      },
+      "slope_down_success": {
+        "value": 0.4583333333333333,
+        "pass": false
+      },
+      "slope_down_velocity": {
+        "value": 0.09038537740707397,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 18.12,
+        "pass": false
+      },
+      "slope_down_stall": {
+        "value": 0.18,
+        "pass": true
+      }
+    },
+    "per_terrain": {
+      "random_rough": {
+        "success_rate": 0.22916666666666666,
+        "planar_RMSE": 0.17726656794548035,
+        "max_cap_seconds": 8.52,
+        "max_stall_seconds": 8.44
+      },
+      "boxes": {
+        "success_rate": 0.0,
+        "planar_RMSE": 0.21792252361774445,
+        "max_cap_seconds": 11.08,
+        "max_stall_seconds": 10.84
+      },
+      "slope_up": {
+        "success_rate": 0.0,
+        "planar_RMSE": 0.2472485452890396,
+        "max_cap_seconds": 15.22,
+        "max_stall_seconds": 15.38
+      },
+      "slope_down": {
+        "success_rate": 0.4583333333333333,
+        "planar_RMSE": 0.09038537740707397,
+        "max_cap_seconds": 18.12,
+        "max_stall_seconds": 0.18
+      }
+    }
+  },
+  "A7_CONSTRAINED": {
+    "checkpoint_sha256": "cd8cf5dc739da1bcbf254bd7a45be94cb7e649bae1ddca27d744ddea1fa0a7f9",
+    "PASS": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 1.0,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.13152222335338593,
+        "pass": true
+      },
+      "flat_vy_rmse": {
+        "value": 0.05327223241329193,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.1504109501838684,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": false,
+        "pass": false
+      },
+      "random_rough_success": {
+        "value": 0.9791666666666666,
+        "pass": true
+      },
+      "random_rough_velocity": {
+        "value": 0.12424193322658539,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 0.02,
+        "pass": true
+      },
+      "random_rough_stall": {
+        "value": 0.6,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.3125,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.18789206445217133,
+        "pass": true
+      },
+      "boxes_cap": {
+        "value": 11.46,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 10.16,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.14583333333333334,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.07744017243385315,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 0.04,
+        "pass": true
+      },
+      "slope_up_stall": {
+        "value": 0.2,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 0.0,
+        "pass": false
+      },
+      "slope_down_velocity": {
+        "value": 0.07550351321697235,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 0.0,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.2,
+        "pass": true
+      }
+    },
+    "per_terrain": {
+      "random_rough": {
+        "success_rate": 0.9791666666666666,
+        "planar_RMSE": 0.12424193322658539,
+        "max_cap_seconds": 0.02,
+        "max_stall_seconds": 0.6
+      },
+      "boxes": {
+        "success_rate": 0.3125,
+        "planar_RMSE": 0.18789206445217133,
+        "max_cap_seconds": 11.46,
+        "max_stall_seconds": 10.16
+      },
+      "slope_up": {
+        "success_rate": 0.14583333333333334,
+        "planar_RMSE": 0.07744017243385315,
+        "max_cap_seconds": 0.04,
+        "max_stall_seconds": 0.2
+      },
+      "slope_down": {
+        "success_rate": 0.0,
+        "planar_RMSE": 0.07550351321697235,
+        "max_cap_seconds": 0.0,
+        "max_stall_seconds": 0.2
+      }
+    }
+  },
+  "A8_MULTI": {
+    "checkpoint_sha256": "dead846ce2135f5ced14a6512369fb88ed85c19d453c0ab839e8cc19d81666e9",
+    "PASS": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 0.9791666666666666,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.09377216547727585,
+        "pass": true
+      },
+      "flat_vy_rmse": {
+        "value": 0.06473052501678467,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.17036904394626617,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": true,
+        "pass": true
+      },
+      "random_rough_success": {
+        "value": 1.0,
+        "pass": true
+      },
+      "random_rough_velocity": {
+        "value": 0.10158925503492355,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 1.74,
+        "pass": true
+      },
+      "random_rough_stall": {
+        "value": 0.28,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.10416666666666667,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.25788629055023193,
+        "pass": false
+      },
+      "boxes_cap": {
+        "value": 11.86,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 11.3,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.375,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.051810190081596375,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 12.52,
+        "pass": false
+      },
+      "slope_up_stall": {
+        "value": 0.0,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.06870783865451813,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 0.0,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.0,
+        "pass": true
+      }
+    },
+    "per_terrain": {
+      "random_rough": {
+        "success_rate": 1.0,
+        "planar_RMSE": 0.10158925503492355,
+        "max_cap_seconds": 1.74,
+        "max_stall_seconds": 0.28
+      },
+      "boxes": {
+        "success_rate": 0.10416666666666667,
+        "planar_RMSE": 0.25788629055023193,
+        "max_cap_seconds": 11.86,
+        "max_stall_seconds": 11.3
+      },
+      "slope_up": {
+        "success_rate": 0.375,
+        "planar_RMSE": 0.051810190081596375,
+        "max_cap_seconds": 12.52,
+        "max_stall_seconds": 0.0
+      },
+      "slope_down": {
+        "success_rate": 1.0,
+        "planar_RMSE": 0.06870783865451813,
+        "max_cap_seconds": 0.0,
+        "max_stall_seconds": 0.0
+      }
+    }
+  },
+  "A10_MULTI_EXPERT": {
+    "checkpoint_sha256": "bc39d3190a6b08322da54d92bdd02f940922bc832337046163d61809931ee2b7",
+    "PASS": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 0.9375,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.0731184259057045,
+        "pass": true
+      },
+      "flat_vy_rmse": {
+        "value": 0.067561574280262,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.15426532924175262,
+        "pass": false
+      },
+      "flat_zero_drift": {
+        "value": true,
+        "pass": true
+      },
+      "random_rough_success": {
+        "value": 0.625,
+        "pass": false
+      },
+      "random_rough_velocity": {
+        "value": 0.16225960850715637,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 2.02,
+        "pass": false
+      },
+      "random_rough_stall": {
+        "value": 0.64,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.0625,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.23997724056243896,
+        "pass": true
+      },
+      "boxes_cap": {
+        "value": 14.22,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 12.74,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.2708333333333333,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.055746667087078094,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 0.8,
+        "pass": true
+      },
+      "slope_up_stall": {
+        "value": 0.0,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.11666733771562576,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 1.1400000000000001,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.0,
+        "pass": true
+      }
+    },
+    "per_terrain": {
+      "random_rough": {
+        "success_rate": 0.625,
+        "planar_RMSE": 0.16225960850715637,
+        "max_cap_seconds": 2.02,
+        "max_stall_seconds": 0.64
+      },
+      "boxes": {
+        "success_rate": 0.0625,
+        "planar_RMSE": 0.23997724056243896,
+        "max_cap_seconds": 14.22,
+        "max_stall_seconds": 12.74
+      },
+      "slope_up": {
+        "success_rate": 0.2708333333333333,
+        "planar_RMSE": 0.055746667087078094,
+        "max_cap_seconds": 0.8,
+        "max_stall_seconds": 0.0
+      },
+      "slope_down": {
+        "success_rate": 1.0,
+        "planar_RMSE": 0.11666733771562576,
+        "max_cap_seconds": 1.1400000000000001,
+        "max_stall_seconds": 0.0
+      }
+    }
+  },
+  "B_BASELINE": {
+    "checkpoint_sha256": "7dffcb9bfd6e86f5fed35de0192e23f3860c8e33d0de06165cff095ba0c043b0",
+    "PASS": false,
+    "gate": {
+      "flat_no_failure_rate": {
+        "value": 1.0,
+        "pass": true
+      },
+      "flat_vx_rmse": {
+        "value": 0.0480828732252121,
+        "pass": true
+      },
+      "flat_vy_rmse": {
+        "value": 0.0642591342329979,
+        "pass": true
+      },
+      "flat_wz_rmse": {
+        "value": 0.10370012372732162,
+        "pass": true
+      },
+      "flat_zero_drift": {
+        "value": true,
+        "pass": true
+      },
+      "random_rough_success": {
+        "value": 0.9583333333333334,
+        "pass": true
+      },
+      "random_rough_velocity": {
+        "value": 0.10820215195417404,
+        "pass": true
+      },
+      "random_rough_cap": {
+        "value": 1.6400000000000001,
+        "pass": true
+      },
+      "random_rough_stall": {
+        "value": 0.42,
+        "pass": true
+      },
+      "boxes_success": {
+        "value": 0.0625,
+        "pass": false
+      },
+      "boxes_velocity": {
+        "value": 0.23968252539634705,
+        "pass": true
+      },
+      "boxes_cap": {
+        "value": 13.86,
+        "pass": false
+      },
+      "boxes_stall": {
+        "value": 11.86,
+        "pass": false
+      },
+      "slope_up_success": {
+        "value": 0.22916666666666666,
+        "pass": false
+      },
+      "slope_up_velocity": {
+        "value": 0.06370943039655685,
+        "pass": true
+      },
+      "slope_up_cap": {
+        "value": 0.08,
+        "pass": true
+      },
+      "slope_up_stall": {
+        "value": 0.0,
+        "pass": true
+      },
+      "slope_down_success": {
+        "value": 1.0,
+        "pass": true
+      },
+      "slope_down_velocity": {
+        "value": 0.10756906867027283,
+        "pass": true
+      },
+      "slope_down_cap": {
+        "value": 1.42,
+        "pass": true
+      },
+      "slope_down_stall": {
+        "value": 0.0,
+        "pass": true
+      }
+    },
+    "per_terrain": {
+      "random_rough": {
+        "success_rate": 0.9583333333333334,
+        "planar_RMSE": 0.10820215195417404,
+        "max_cap_seconds": 1.6400000000000001,
+        "max_stall_seconds": 0.42
+      },
+      "boxes": {
+        "success_rate": 0.0625,
+        "planar_RMSE": 0.23968252539634705,
+        "max_cap_seconds": 13.86,
+        "max_stall_seconds": 11.86
+      },
+      "slope_up": {
+        "success_rate": 0.22916666666666666,
+        "planar_RMSE": 0.06370943039655685,
+        "max_cap_seconds": 0.08,
+        "max_stall_seconds": 0.0
+      },
+      "slope_down": {
+        "success_rate": 1.0,
+        "planar_RMSE": 0.10756906867027283,
+        "max_cap_seconds": 1.42,
+        "max_stall_seconds": 0.0
+      }
+    }
+  }
+}

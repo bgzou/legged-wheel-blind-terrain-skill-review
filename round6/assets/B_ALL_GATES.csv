@@ -1,0 +1,19 @@
+stage,run,metric,result,status,note
+B0,upstream_lock,commits/model,robot_lab 26acb225; rl_sar 376d42c9; model eda0c490,PASS,0 GPU
+B1,B1_laneP,A1-A6,all pass,PASS,interface/decode/PD/wheel sign
+B1,B1_laneP,flat smoke,7/7 conditions,CONDITIONAL,tracking not validated
+B1b,B1b_plant,parity,vx bias 4.73%/0.03%; air-spin 6.56x,NOT_VALIDATED,contact/slip
+B2,B2_native,50 smoke,50/50 160.4s,PASS,usd route
+B2,B2_native,training 2000,reward 77.90; err_xy .434; level 4.96,PASS,73.1 GPU-min
+B2,B2_native,training 4000,err_xy .319-.376; model_3999 278ad6d9,PASS,80.96 GPU-min approximate resume
+B2,B2_dev,2000 flat 24/24 rough 144/144,PASS_WEAK,stairs up tilt p95 69deg
+B2,B2_dev,4000 stairs up 23.7deg,PASS,up converges
+B2,B2_dev,4000 stairs down 37.2deg,FAIL_UPSTREAM,worse than 25.1 at 2000
+B2,B2_dev,4000 flat 24/24; rough 144/144; others <=25.3deg,PASS,
+B2,B2_urdf,URDF spawn test,URDF_SPAWN_OK joints=16 bodies=31,PASS,USD pre-conversion avoidable
+B3,B3_native,AS2-W native recipe,not run,SKIPPED,needs mapping+backend control
+B4,B4_strict,strict262,not run,SKIPPED,depends B3
+B5,B5_matrix,2x2,not run,SKIPPED,depends B4
+B6,B6_diagnosis,diagnosis,partial,NOT_RUN,no failed training
+B7,B7_stability,M2/M3,not run,SKIPPED,no M2
+B8,B8_report,report,complete,COMPLETE,partial pass documented
